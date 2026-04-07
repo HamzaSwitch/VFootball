@@ -1,0 +1,694 @@
+/**
+ * ========================================
+ * VFootball Complete Design System
+ * ========================================
+ *
+ * This file contains ALL design tokens for VFootball brand
+ * Use this EXACT file in both frontend-user and frontend-admin
+ * DO NOT modify spacing, colors, or any values without approval
+ *
+ * Version: 1.0.0
+ * Last Updated: 2025-11-06
+ * ========================================
+ */
+
+/* ========================================
+   COLOR SYSTEM
+   ======================================== */
+:root {
+  /* Primary Brand Colors */
+  --vf-primary-red: #dc2626;
+  --vf-primary-blue: #df2946;
+  --vf-primary-green: #16a34a;
+  --vf-accent-red: #df2946;
+  --vf-live-red: #df2946;
+
+  /* Dark Theme Colors (Default) */
+  --vf-bg-primary: #0f172a;
+  --vf-bg-secondary: #1e293b;
+  --vf-bg-tertiary: #334155;
+  --vf-bg-card: #1e293b;
+  --vf-bg-hover: #334155;
+  --vf-bg-main: #161616;
+  --vf-bg-card-main: #1c1e1d;
+  --vf-bg-sidebar: #303030;
+
+  /* Text Colors (Dark Theme) */
+  --vf-text-primary: #f8fafc;
+  --vf-text-secondary: #cbd5e1;
+  --vf-text-muted: #94a3b8;
+  --vf-text-accent: #60a5fa;
+  --vf-text-primary-main: #ffffff;
+  --vf-text-secondary-main: #808080;
+
+  /* Border Colors (Dark Theme) */
+  --vf-border-primary: #334155;
+  --vf-border-secondary: #475569;
+  --vf-border-subtle: #303030;
+
+  /* Status Colors */
+  --vf-status-live: #dc2626;
+  --vf-status-finished: #64748b;
+  --vf-status-scheduled: #94a3b8;
+
+  /* League Brand Colors */
+  --vf-premier-league: #37003c;
+  --vf-la-liga: #ff6b00;
+  --vf-bundesliga: #d20515;
+  --vf-serie-a: #0066cc;
+  --vf-ligue-1: #dba111;
+
+  /* Success/Warning/Error Colors */
+  --vf-success: #22c55e;
+  --vf-warning: #f59e0b;
+  --vf-error: #ef4444;
+  --vf-info: #3b82f6;
+}
+
+/* Light Theme Overrides */
+[data-theme="light"] {
+  /* Light Theme Backgrounds */
+  --vf-bg-primary: #ffffff;
+  --vf-bg-secondary: #f8f9fa;
+  --vf-bg-tertiary: #e9ecef;
+  --vf-bg-card: #ffffff;
+  --vf-bg-hover: #f8f9fa;
+  --vf-bg-main: #ffffff;
+  --vf-bg-card-main: #f8f9fa;
+  --vf-bg-sidebar: #e9ecef;
+
+  /* Light Theme Text */
+  --vf-text-primary: #212529;
+  --vf-text-secondary: #6c757d;
+  --vf-text-muted: #868e96;
+  --vf-text-accent: #0066cc;
+  --vf-text-primary-main: #212529;
+  --vf-text-secondary-main: #6c757d;
+
+  /* Light Theme Borders */
+  --vf-border-primary: #dee2e6;
+  --vf-border-secondary: #adb5bd;
+  --vf-border-subtle: #dee2e6;
+
+  /* Keep brand colors consistent */
+  --vf-accent-red: #df2946;
+  --vf-live-red: #df2946;
+}
+
+/* ========================================
+   SPACING SYSTEM (EXACT PIXELS)
+   ======================================== */
+:root {
+  /* Base Spacing Units */
+  --vf-space-0: 0;
+  --vf-space-1: 0.25rem;    /* 4px */
+  --vf-space-2: 0.5rem;     /* 8px */
+  --vf-space-3: 0.75rem;    /* 12px */
+  --vf-space-4: 1rem;       /* 16px */
+  --vf-space-5: 1.25rem;    /* 20px */
+  --vf-space-6: 1.5rem;     /* 24px */
+  --vf-space-8: 2rem;       /* 32px */
+  --vf-space-10: 2.5rem;    /* 40px */
+  --vf-space-12: 3rem;      /* 48px */
+
+  /* Component-Specific Spacing */
+  --vf-header-padding: 0 24px;
+  --vf-card-padding: 1.5rem;           /* 24px */
+  --vf-card-padding-sm: 1rem;          /* 16px */
+  --vf-section-gap: 1.5rem;            /* 24px */
+  --vf-match-card-padding: 1rem 1.5rem; /* 16px 24px */
+  --vf-sidebar-padding: 1.5rem;        /* 24px */
+  --vf-container-padding: 0 1rem;      /* 0 16px */
+}
+
+/* ========================================
+   TYPOGRAPHY SYSTEM
+   ======================================== */
+:root {
+  /* Font Family */
+  --vf-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+
+  /* Font Sizes */
+  --vf-text-xs: 0.75rem;      /* 12px */
+  --vf-text-sm: 0.875rem;     /* 14px */
+  --vf-text-base: 14px;       /* 14px - base */
+  --vf-text-md: 1rem;         /* 16px */
+  --vf-text-lg: 1.125rem;     /* 18px */
+  --vf-text-xl: 1.25rem;      /* 20px */
+  --vf-text-2xl: 1.5rem;      /* 24px */
+  --vf-text-3xl: 2rem;        /* 32px */
+
+  /* Line Heights */
+  --vf-leading-none: 1;
+  --vf-leading-tight: 1.25;
+  --vf-leading-normal: 1.5;
+  --vf-leading-relaxed: 1.75;
+
+  /* Font Weights */
+  --vf-font-normal: 400;
+  --vf-font-medium: 500;
+  --vf-font-semibold: 600;
+  --vf-font-bold: 700;
+}
+
+/* ========================================
+   BORDER RADIUS SYSTEM
+   ======================================== */
+:root {
+  --vf-rounded-none: 0;
+  --vf-rounded-sm: 4px;
+  --vf-rounded: 6px;
+  --vf-rounded-md: 8px;
+  --vf-rounded-lg: 12px;
+  --vf-rounded-xl: 16px;
+  --vf-rounded-full: 50%;
+
+  /* Component-Specific Radius */
+  --vf-logo-radius: 8px;
+  --vf-button-radius: 6px;
+  --vf-card-radius: 12px;
+  --vf-input-radius: 8px;
+  --vf-badge-radius: 4px;
+}
+
+/* ========================================
+   SHADOW SYSTEM
+   ======================================== */
+:root {
+  --vf-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --vf-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --vf-shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --vf-shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+  --vf-shadow-xl: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --vf-shadow-2xl: 0 20px 50px rgba(0, 0, 0, 0.4);
+
+  /* Brand-Specific Shadows */
+  --vf-shadow-red: 0 4px 12px rgba(223, 41, 70, 0.3);
+  --vf-shadow-green: 0 4px 12px rgba(34, 197, 94, 0.3);
+}
+
+/* ========================================
+   DIMENSION SYSTEM
+   ======================================== */
+:root {
+  /* Heights */
+  --vf-header-height: 60px;
+  --vf-header-height-lg: 70px;
+  --vf-button-height: 40px;
+  --vf-button-height-sm: 32px;
+  --vf-input-height: 40px;
+
+  /* Widths */
+  --vf-max-width: 1440px;
+  --vf-sidebar-width: 280px;
+  --vf-sidebar-width-collapsed: 60px;
+  --vf-news-sidebar-width: 300px;
+
+  /* Icon Sizes */
+  --vf-icon-xs: 14px;
+  --vf-icon-sm: 16px;
+  --vf-icon-md: 20px;
+  --vf-icon-lg: 24px;
+  --vf-icon-xl: 32px;
+
+  /* Logo Sizes */
+  --vf-logo-size: 32px;
+  --vf-team-logo-width: 24px;
+  --vf-team-logo-height: 30px;
+  --vf-league-logo-sm: 24px;
+  --vf-league-logo-md: 32px;
+}
+
+/* ========================================
+   ANIMATION & TRANSITION SYSTEM
+   ======================================== */
+:root {
+  /* Transition Durations */
+  --vf-duration-fast: 0.1s;
+  --vf-duration-normal: 0.2s;
+  --vf-duration-slow: 0.3s;
+  --vf-duration-slower: 0.5s;
+
+  /* Transition Easings */
+  --vf-ease-linear: linear;
+  --vf-ease-in: ease-in;
+  --vf-ease-out: ease-out;
+  --vf-ease-in-out: ease-in-out;
+  --vf-ease-default: ease;
+
+  /* Combined Transitions */
+  --vf-transition-fast: 0.1s ease;
+  --vf-transition: 0.2s ease;
+  --vf-transition-slow: 0.3s ease;
+  --vf-transition-all: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ========================================
+   Z-INDEX SYSTEM
+   ======================================== */
+:root {
+  --vf-z-base: 1;
+  --vf-z-dropdown: 100;
+  --vf-z-sticky: 100;
+  --vf-z-modal-backdrop: 900;
+  --vf-z-modal: 999;
+  --vf-z-header: 1000;
+  --vf-z-notification: 1000;
+  --vf-z-tooltip: 9999;
+}
+
+/* ========================================
+   GLOBAL RESETS & BASE STYLES
+   ======================================== */
+
+/* Smooth theme transitions */
+* {
+  transition: var(--vf-transition-all);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--vf-font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--vf-bg-primary);
+  color: var(--vf-text-primary);
+  font-size: var(--vf-text-base);
+  line-height: var(--vf-leading-normal);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ========================================
+   TYPOGRAPHY CLASSES
+   ======================================== */
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: var(--vf-font-semibold);
+  color: var(--vf-text-primary);
+}
+
+h1 { font-size: var(--vf-text-3xl); }
+h2 { font-size: var(--vf-text-2xl); }
+h3 { font-size: var(--vf-text-xl); }
+h4 { font-size: var(--vf-text-lg); }
+h5 { font-size: var(--vf-text-md); }
+h6 { font-size: var(--vf-text-sm); }
+
+/* ========================================
+   LAYOUT COMPONENTS
+   ======================================== */
+
+.vf-container {
+  max-width: var(--vf-max-width);
+  margin: 0 auto;
+  padding: var(--vf-container-padding);
+}
+
+.vf-main-content,
+.vf-support-page,
+.vf-match-detail-page {
+  max-width: var(--vf-max-width);
+  margin: 0 auto;
+}
+
+/* ========================================
+   HEADER COMPONENT (SHARED)
+   ======================================== */
+
+.vf-header {
+  background: var(--vf-bg-card-main);
+  height: var(--vf-header-height);
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--vf-bg-card-main);
+  position: sticky;
+  top: 0;
+  z-index: var(--vf-z-header);
+}
+
+.vf-header-content {
+  max-width: var(--vf-max-width);
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--vf-header-padding);
+}
+
+/* ========================================
+   LOGO COMPONENT (SHARED - 100% EXACT)
+   ======================================== */
+
+.vf-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--vf-space-2);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.vf-logo-icon {
+  width: var(--vf-logo-size);
+  height: var(--vf-logo-size);
+  background: var(--vf-accent-red);
+  border-radius: var(--vf-logo-radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: var(--vf-font-bold);
+  font-size: var(--vf-text-md);
+}
+
+.vf-logo-text {
+  font-size: var(--vf-text-lg);
+  font-weight: var(--vf-font-semibold);
+  color: var(--vf-text-primary-main);
+}
+
+/* ========================================
+   THEME TOGGLE BUTTON (SHARED - 100% EXACT)
+   ======================================== */
+
+.vf-theme-toggle {
+  width: var(--vf-button-height);
+  height: var(--vf-button-height);
+  border-radius: var(--vf-rounded-full);
+  border: 1px solid var(--vf-border-subtle);
+  background: var(--vf-bg-sidebar);
+  color: var(--vf-text-primary-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--vf-transition-slow);
+  position: relative;
+  overflow: hidden;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  padding: 0;
+  margin: 0;
+}
+
+.vf-theme-toggle:hover {
+  background: var(--vf-accent-red);
+  color: white;
+  border-color: var(--vf-accent-red);
+  transform: translateY(-1px);
+  box-shadow: var(--vf-shadow-red);
+}
+
+.vf-theme-toggle:active {
+  transform: translateY(0);
+  transition: transform var(--vf-duration-fast);
+}
+
+.vf-theme-icon {
+  transition: all var(--vf-transition-slow);
+  transform-origin: center;
+}
+
+.vf-theme-toggle:hover .vf-theme-icon {
+  transform: rotate(20deg) scale(1.1);
+}
+
+.vf-theme-toggle:focus {
+  outline: 2px solid var(--vf-accent-red);
+  outline-offset: 2px;
+}
+
+/* Light Theme Header Overrides */
+[data-theme="light"] .vf-header {
+  background: var(--vf-bg-secondary);
+  border-bottom: 1px solid var(--vf-bg-secondary);
+}
+
+[data-theme="light"] .vf-theme-toggle {
+  background: var(--vf-bg-tertiary);
+  border: 1px solid var(--vf-border-primary);
+  color: var(--vf-text-primary);
+}
+
+/* ========================================
+   BUTTON SYSTEM (SHARED - 100% EXACT)
+   ======================================== */
+
+.vf-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--vf-font-semibold);
+  font-size: var(--vf-text-sm);
+  border-radius: var(--vf-button-radius);
+  cursor: pointer;
+  transition: all var(--vf-transition);
+  border: none;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+.vf-btn-primary {
+  background: var(--vf-accent-red);
+  color: white;
+  border: 1px solid var(--vf-accent-red);
+}
+
+.vf-btn-primary:hover {
+  background: #c71f38;
+  border-color: #c71f38;
+  transform: translateY(-1px);
+  box-shadow: var(--vf-shadow-red);
+}
+
+.vf-btn-primary:active {
+  transform: translateY(0);
+}
+
+.vf-btn-secondary {
+  background: var(--vf-bg-card);
+  color: var(--vf-text-primary);
+  border: 1px solid var(--vf-border-primary);
+}
+
+.vf-btn-secondary:hover {
+  background: var(--vf-bg-hover);
+  border-color: var(--vf-border-secondary);
+}
+
+.vf-btn-ghost {
+  background: transparent;
+  color: var(--vf-text-secondary);
+  border: 1px solid transparent;
+}
+
+.vf-btn-ghost:hover {
+  background: var(--vf-bg-hover);
+  color: var(--vf-text-primary);
+}
+
+/* ========================================
+   CARD SYSTEM (SHARED - 100% EXACT)
+   ======================================== */
+
+.vf-card {
+  background: var(--vf-bg-card);
+  border: 1px solid var(--vf-border-subtle);
+  border-radius: var(--vf-card-radius);
+  padding: var(--vf-card-padding);
+  transition: all var(--vf-transition);
+}
+
+.vf-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--vf-shadow-md);
+}
+
+.vf-card-no-hover {
+  background: var(--vf-bg-card);
+  border: 1px solid var(--vf-border-subtle);
+  border-radius: var(--vf-card-radius);
+  padding: var(--vf-card-padding);
+}
+
+/* ========================================
+   ANIMATIONS (SHARED - 100% EXACT)
+   ======================================== */
+
+@keyframes vf-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes vf-slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes vf-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes vf-fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.vf-pulse { animation: vf-pulse 2s infinite; }
+.vf-slide-in { animation: vf-slideIn var(--vf-transition-slow) ease-out; }
+.vf-spin { animation: vf-spin 1s linear infinite; }
+.vf-fade-in { animation: vf-fadeIn var(--vf-transition-slow) ease-out; }
+
+/* ========================================
+   LOADING & ERROR STATES (SHARED)
+   ======================================== */
+
+.vf-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--vf-space-8);
+  color: var(--vf-text-muted);
+}
+
+.vf-spinner {
+  width: var(--vf-icon-lg);
+  height: var(--vf-icon-lg);
+  border: 2px solid var(--vf-border-primary);
+  border-top: 2px solid var(--vf-accent-red);
+  border-radius: var(--vf-rounded-full);
+  animation: vf-spin 1s linear infinite;
+}
+
+.vf-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--vf-space-8);
+  color: var(--vf-error);
+  text-align: center;
+  flex-direction: column;
+  gap: var(--vf-space-4);
+}
+
+/* ========================================
+   RESPONSIVE BREAKPOINTS
+   ======================================== */
+
+/* Mobile First Approach */
+@media (max-width: 480px) {
+  :root {
+    --vf-header-height: 60px;
+    --vf-card-padding: 1rem;
+    --vf-header-padding: 0 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .vf-header {
+    height: var(--vf-header-height);
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --vf-sidebar-width: 250px;
+  }
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --vf-news-sidebar-width: 280px;
+  }
+}
+
+/* ========================================
+   UTILITY CLASSES
+   ======================================== */
+
+/* Text Alignment */
+.vf-text-center { text-align: center; }
+.vf-text-left { text-align: left; }
+.vf-text-right { text-align: right; }
+
+/* Display */
+.vf-hidden { display: none !important; }
+.vf-visible { display: block !important; }
+.vf-flex { display: flex; }
+.vf-inline-flex { display: inline-flex; }
+
+/* Spacing Utilities */
+.vf-mt-1 { margin-top: var(--vf-space-1); }
+.vf-mt-2 { margin-top: var(--vf-space-2); }
+.vf-mt-4 { margin-top: var(--vf-space-4); }
+.vf-mt-6 { margin-top: var(--vf-space-6); }
+
+.vf-mb-1 { margin-bottom: var(--vf-space-1); }
+.vf-mb-2 { margin-bottom: var(--vf-space-2); }
+.vf-mb-4 { margin-bottom: var(--vf-space-4); }
+.vf-mb-6 { margin-bottom: var(--vf-space-6); }
+
+.vf-p-2 { padding: var(--vf-space-2); }
+.vf-p-4 { padding: var(--vf-space-4); }
+.vf-p-6 { padding: var(--vf-space-6); }
+
+/* Border Radius */
+.vf-rounded { border-radius: var(--vf-rounded); }
+.vf-rounded-md { border-radius: var(--vf-rounded-md); }
+.vf-rounded-lg { border-radius: var(--vf-rounded-lg); }
+.vf-rounded-full { border-radius: var(--vf-rounded-full); }
+
+/* Font Weight */
+.vf-font-bold { font-weight: var(--vf-font-bold); }
+.vf-font-semibold { font-weight: var(--vf-font-semibold); }
+.vf-font-medium { font-weight: var(--vf-font-medium); }
+
+/* Font Size */
+.vf-text-xs { font-size: var(--vf-text-xs); }
+.vf-text-sm { font-size: var(--vf-text-sm); }
+.vf-text-base { font-size: var(--vf-text-base); }
+.vf-text-lg { font-size: var(--vf-text-lg); }
+
+/**
+ * ========================================
+ * END OF VFOOTBALL DESIGN SYSTEM
+ * ========================================
+ *
+ * Usage Instructions:
+ *
+ * 1. Import this file FIRST in your app:
+ *    import '@/shared-branding/vfootball-design-system.css';
+ *
+ * 2. Use CSS variables in your components:
+ *    background: var(--vf-bg-card);
+ *    padding: var(--vf-card-padding);
+ *    color: var(--vf-text-primary);
+ *
+ * 3. Use utility classes:
+ *    <div className="vf-card vf-p-4 vf-rounded-lg">
+ *
+ * 4. DO NOT override these values in component CSS
+ *
+ * 5. For new components, use existing tokens
+ *
+ * ========================================
+ */

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VFootball Project Mind Map</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: #1a1a2e;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            background: #16213e;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #00ff88;
+            margin-bottom: 40px;
+            font-size: 36px;
+            text-shadow: 0 0 20px rgba(0,255,136,0.5);
+        }
+        
+        .mindmap {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .level-1 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            box-shadow: 0 5px 20px rgba(102,126,234,0.4);
+        }
+        
+        .branches {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .branch {
+            background: #0f3460;
+            border-radius: 12px;
+            padding: 20px;
+            border-left: 4px solid #00ff88;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .branch:hover {
+            transform: translateX(10px);
+            box-shadow: 0 5px 25px rgba(0,255,136,0.3);
+        }
+        
+        .branch-title {
+            color: #00ff88;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .branch-items {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        
+        .item {
+            background: rgba(255,255,255,0.05);
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            color: #e0e0e0;
+            transition: background 0.2s;
+        }
+        
+        .item:hover {
+            background: rgba(0,255,136,0.1);
+            color: #fff;
+        }
+        
+        .item.file {
+            border-left: 3px solid #ffd700;
+            color: #ffd700;
+        }
+        
+        .item.folder {
+            border-left: 3px solid #00bcd4;
+            color: #00bcd4;
+        }
+        
+        .icon {
+            font-size: 24px;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .stat-card {
+            background: rgba(0,255,136,0.1);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #00ff88;
+        }
+        
+        .stat-label {
+            font-size: 12px;
+            color: #999;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏆 VFootball Project Structure</h1>
+        
+        <div class="mindmap">
+            <div class="level-1">
+                /D/Desktop/VFootball
+            </div>
+            
+            <div class="branches">
+                <!-- Frontend Branch -->
+                <div class="branch">
+                    <div class="branch-title">
+                        <span class="icon">🎨</span> Frontend
+                    </div>
+                    <div class="branch-items">
+                        <div class="item folder">📁 /src - Source code</div>
+                        <div class="item folder">📁 /build - Production build</div>
+                        <div class="item folder">📁 /public - Static assets</div>
+                        <div class="item folder">📁 /node_modules - Dependencies</div>
+                        <div class="item file">📄 nginx.conf - Server config</div>
+                        <div class="item file">📄 package.json - Dependencies</div>
+                        <div class="item file">📄 Dockerfile - Container setup</div>
+                        <div class="item file">📄 .env files - Environment vars</div>
+                    </div>
+                </div>
+                
+                <!-- Backend Branch -->
+                <div class="branch">
+                    <div class="branch-title">
+                        <span class="icon">⚙️</span> Backend
+                    </div>
+                    <div class="branch-items">
+                        <div class="item file">📄 server.js - Main server</div>
+                        <div class="item folder">📁 /routes - API endpoints</div>
+                        <div class="item folder">📁 /services - Business logic</div>
+                        <div class="item folder">📁 /middleware - Request handlers</div>
+                        <div class="item folder">📁 /utils - Helper functions</div>
+                        <div class="item folder">📁 /config - Configuration</div>
+                        <div class="item file">📄 Dockerfile - Container setup</div>
+                        <div class="item file">📄 package.json - Dependencies</div>
+                    </div>
+                </div>
+                
+                <!-- Data & Config Branch -->
+                <div class="branch">
+                    <div class="branch-title">
+                        <span class="icon">💾</span> Data & Config
+                    </div>
+                    <div class="branch-items">
+                        <div class="item file">📄 matches.json - Match data</div>
+                        <div class="item file">📄 channels.json - Channel data</div>
+                        <div class="item folder">📁 /data - Data storage</div>
+                        <div class="item file">📄 .env - Environment variables</div>
+                        <div class="item file">📄 .env.production - Prod config</div>
+                        <div class="item file">📄 .env.example - Config template</div>
+                        <div class="item file">📄 tsconfig.json - TypeScript config</div>
+                    </div>
+                </div>
+                
+                <!-- Development Branch -->
+                <div class="branch">
+                    <div class="branch-title">
+                        <span class="icon">🚀</span> Development
+                    </div>
+                    <div class="branch-items">
+                        <div class="item folder">📁 /scripts - Build scripts</div>
+                        <div class="item folder">📁 /tests - Test suites</div>
+                        <div class="item folder">📁 /types - TypeScript types</div>
+                        <div class="item folder">📁 /.github - GitHub config</div>
+                        <div class="item file">📄 jest.config.js - Test config</div>
+                    </div>
+                </div>
+                
+                <!-- Documentation Branch -->
+                <div class="branch">
+                    <div class="branch-title">
+                        <span class="icon">📚</span> Documentation
+                    </div>
+                    <div class="branch-items">
+                        <div class="item folder">📁 /docs - Documentation</div>
+                        <div class="item file">📄 README.md - Project guide</div>
+                        <div class="item file">📄 API_VERSIONING.md - API docs</div>
+                        <div class="item file">📄 .gitignore - Git ignore rules</div>
+                    </div>
+                </div>
+                
+                <!-- Dependencies Branch -->
+                <div class="branch">
+                    <div class="branch-title">
+                        <span class="icon">📦</span> Dependencies
+                    </div>
+                    <div class="branch-items">
+                        <div class="item folder">📁 /node_modules - NPM packages</div>
+                        <div class="item file">📄 package.json - Main deps</div>
+                        <div class="item file">📄 package-lock.json - Lock file</div>
+                        <div class="item folder">📁 /.claude - Claude config</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-value">2</div>
+                    <div class="stat-label">Main Applications</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">Frontend + Backend</div>
+                    <div class="stat-label">Architecture</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">Docker</div>
+                    <div class="stat-label">Containerization</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">TypeScript</div>
+                    <div class="stat-label">Type Safety</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

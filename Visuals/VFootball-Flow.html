@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VFootball Backend Process Flow</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: white;
+            overflow: auto;
+        }
+        #mindmap {
+            width: 100%;
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <svg id="mindmap" viewBox="0 0 2000 1400" xmlns="http://www.w3.org/2000/svg">
+        <!-- START - Data Collection -->
+        <rect x="100" y="200" width="180" height="80" rx="10" fill="#E3F2FD" stroke="#1976D2" stroke-width="2"/>
+        <text x="190" y="235" text-anchor="middle" font-size="14" font-weight="bold" fill="#1976D2">1. Data Collection</text>
+        <text x="190" y="255" text-anchor="middle" font-size="12" fill="#1976D2">Gather Sources</text>
+
+        <!-- Arrow to Processing -->
+        <path d="M 280 240 L 350 240" stroke="#666" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+
+        <!-- Processing Step -->
+        <rect x="370" y="200" width="180" height="80" rx="10" fill="#F3E5F5" stroke="#7B1FA2" stroke-width="2"/>
+        <text x="460" y="235" text-anchor="middle" font-size="14" font-weight="bold" fill="#7B1FA2">2. Processing</text>
+        <text x="460" y="255" text-anchor="middle" font-size="12" fill="#7B1FA2">Parse & Normalize</text>
+
+        <!-- Arrow to Storage -->
+        <path d="M 550 240 L 620 240" stroke="#666" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+
+        <!-- Storage Step -->
+        <rect x="640" y="200" width="180" height="80" rx="10" fill="#FFF3E0" stroke="#F57C00" stroke-width="2"/>
+        <text x="730" y="235" text-anchor="middle" font-size="14" font-weight="bold" fill="#F57C00">3. Storage</text>
+        <text x="730" y="255" text-anchor="middle" font-size="12" fill="#F57C00">Index & Cache</text>
+
+        <!-- Arrow to API -->
+        <path d="M 820 240 L 890 240" stroke="#666" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+
+        <!-- API Delivery -->
+        <rect x="910" y="200" width="180" height="80" rx="10" fill="#E8F5E9" stroke="#388E3C" stroke-width="2"/>
+        <text x="1000" y="235" text-anchor="middle" font-size="14" font-weight="bold" fill="#388E3C">4. API Delivery</text>
+        <text x="1000" y="255" text-anchor="middle" font-size="12" fill="#388E3C">Serve Data</text>
+
+        <!-- Sub-processes branching out -->
+
+        <!-- Data Collection branches -->
+        <path d="M 190 200 Q 150 150, 100 100" stroke="#1976D2" stroke-width="2" fill="none"/>
+        <rect x="20" y="70" width="160" height="60" rx="8" fill="#E8F4FD" stroke="#42A5F5" stroke-width="1"/>
+        <text x="100" y="95" text-anchor="middle" font-size="12" fill="#1565C0">API-Football</text>
+        <text x="100" y="115" text-anchor="middle" font-size="10" fill="#1565C0">Match Data</text>
+
+        <path d="M 190 200 Q 190 150, 190 100" stroke="#1976D2" stroke-width="2" fill="none"/>
+        <rect x="110" y="70" width="160" height="60" rx="8" fill="#FFF8E1" stroke="#FFA726" stroke-width="1"/>
+        <text x="190" y="95" text-anchor="middle" font-size="12" fill="#E65100">Manual Data</text>
+        <text x="190" y="115" text-anchor="middle" font-size="10" fill="#E65100">LiveSoccerTV</text>
+
+        <path d="M 190 200 Q 230 150, 280 100" stroke="#1976D2" stroke-width="2" fill="none"/>
+        <rect x="200" y="70" width="160" height="60" rx="8" fill="#E8F4FD" stroke="#42A5F5" stroke-width="1"/>
+        <text x="280" y="95" text-anchor="middle" font-size="12" fill="#1565C0">IPTV M3U</text>
+        <text x="280" y="115" text-anchor="middle" font-size="10" fill="#1565C0">Playlists</text>
+
+        <!-- Processing branches -->
+        <path d="M 460 200 Q 420 150, 380 100" stroke="#7B1FA2" stroke-width="2" fill="none"/>
+        <rect x="300" y="70" width="160" height="60" rx="8" fill="#F8E8FD" stroke="#AB47BC" stroke-width="1"/>
+        <text x="380" y="95" text-anchor="middle" font-size="12" fill="#6A1B9A">Scheduler</text>
+        <text x="380" y="115" text-anchor="middle" font-size="10" fill="#6A1B9A">7-Day Refresh</text>
+
+        <path d="M 460 200 Q 460 150, 460 100" stroke="#7B1FA2" stroke-width="2" fill="none"/>
+        <rect x="380" y="70" width="160" height="60" rx="8" fill="#F8E8FD" stroke="#AB47BC" stroke-width="1"/>
+        <text x="460" y="95" text-anchor="middle" font-size="12" fill="#6A1B9A">Normalizer</text>
+        <text x="460" y="115" text-anchor="middle" font-size="10" fill="#6A1B9A">Fuzzy Match</text>
+
+        <path d="M 460 200 Q 500 150, 540 100" stroke="#7B1FA2" stroke-width="2" fill="none"/>
+        <rect x="460" y="70" width="160" height="60" rx="8" fill="#F8E8FD" stroke="#AB47BC" stroke-width="1"/>
+        <text x="540" y="95" text-anchor="middle" font-size="12" fill="#6A1B9A">AutoUpdater</text>
+        <text x="540" y="115" text-anchor="middle" font-size="10" fill="#6A1B9A">Combine Data</text>
+
+        <!-- Storage branches -->
+        <path d="M 730 200 Q 690 150, 650 100" stroke="#F57C00" stroke-width="2" fill="none"/>
+        <rect x="570" y="70" width="160" height="60" rx="8" fill="#FFF6E8" stroke="#FFB74D" stroke-width="1"/>
+        <text x="650" y="95" text-anchor="middle" font-size="12" fill="#E65100">Channel Index</text>
+        <text x="650" y="115" text-anchor="middle" font-size="10" fill="#E65100">658 Channels</text>
+
+        <path d="M 730 200 Q 730 150, 730 100" stroke="#F57C00" stroke-width="2" fill="none"/>
+        <rect x="650" y="70" width="160" height="60" rx="8" fill="#FFF6E8" stroke="#FFB74D" stroke-width="1"/>
+        <text x="730" y="95" text-anchor="middle" font-size="12" fill="#E65100">Sessions</text>
+        <text x="730" y="115" text-anchor="middle" font-size="10" fill="#E65100">IPTV Auth</text>
+
+        <path d="M 730 200 Q 770 150, 810 100" stroke="#F57C00" stroke-width="2" fill="none"/>
+        <rect x="730" y="70" width="160" height="60" rx="8" fill="#FFF6E8" stroke="#FFB74D" stroke-width="1"/>
+        <text x="810" y="95" text-anchor="middle" font-size="12" fill="#E65100">Match Cache</text>
+        <text x="810" y="115" text-anchor="middle" font-size="10" fill="#E65100">30min TTL</text>
+
+        <!-- API Delivery branches -->
+        <path d="M 1000 200 Q 960 150, 920 100" stroke="#388E3C" stroke-width="2" fill="none"/>
+        <rect x="840" y="70" width="160" height="60" rx="8" fill="#F0F8F0" stroke="#66BB6A" stroke-width="1"/>
+        <text x="920" y="95" text-anchor="middle" font-size="12" fill="#2E7D32">Match API</text>
+        <text x="920" y="115" text-anchor="middle" font-size="10" fill="#2E7D32">/api/matches</text>
+
+        <path d="M 1000 200 Q 1000 150, 1000 100" stroke="#F44336" stroke-width="3" fill="none"/>
+        <rect x="920" y="70" width="160" height="60" rx="8" fill="#FFEBEE" stroke="#F44336" stroke-width="2"/>
+        <text x="1000" y="90" text-anchor="middle" font-size="12" font-weight="bold" fill="#C62828">HLS Proxy</text>
+        <text x="1000" y="110" text-anchor="middle" font-size="10" fill="#C62828">BOTTLENECK</text>
+        <text x="1000" y="125" text-anchor="middle" font-size="10" fill="#C62828">Restreaming!</text>
+
+        <path d="M 1000 200 Q 1040 150, 1080 100" stroke="#388E3C" stroke-width="2" fill="none"/>
+        <rect x="1000" y="70" width="160" height="60" rx="8" fill="#F0F8F0" stroke="#66BB6A" stroke-width="1"/>
+        <text x="1080" y="95" text-anchor="middle" font-size="12" fill="#2E7D32">Channel Search</text>
+        <text x="1080" y="115" text-anchor="middle" font-size="10" fill="#2E7D32">Fuse.js</text>
+
+        <!-- Bottom process flow -->
+
+        <!-- Frontend Connection -->
+        <rect x="100" y="400" width="180" height="80" rx="10" fill="#E3F2FD" stroke="#1976D2" stroke-width="2"/>
+        <text x="190" y="425" text-anchor="middle" font-size="14" font-weight="bold" fill="#1976D2">Frontend</text>
+        <text x="190" y="445" text-anchor="middle" font-size="12" fill="#1976D2">Stays Connected</text>
+        <text x="190" y="465" text-anchor="middle" font-size="12" fill="#1976D2">Continuous Polling</text>
+
+        <path d="M 280 440 L 350 440" stroke="#666" stroke-width="2" fill="none"/>
+        <path d="M 350 440 L 280 440" stroke="#666" stroke-width="2" fill="none"/>
+        <text x="315" y="430" text-anchor="middle" font-size="10" fill="#666">↔ Live Connection</text>
+
+        <!-- Backend Serving -->
+        <rect x="370" y="400" width="180" height="80" rx="10" fill="#F3E5F5" stroke="#9C27B0" stroke-width="2"/>
+        <text x="460" y="425" text-anchor="middle" font-size="14" font-weight="bold" fill="#7B1FA2">Backend Serving</text>
+        <text x="460" y="445" text-anchor="middle" font-size="12" fill="#7B1FA2">Updated Data</text>
+        <text x="460" y="465" text-anchor="middle" font-size="12" fill="#7B1FA2">Every 30min</text>
+
+        <path d="M 550 440 L 620 440" stroke="#666" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+
+        <!-- CURRENT: Proxy URLs -->
+        <rect x="640" y="400" width="180" height="80" rx="10" fill="#FFEBEE" stroke="#F44336" stroke-width="3"/>
+        <text x="730" y="425" text-anchor="middle" font-size="12" font-weight="bold" fill="#C62828">CURRENT: Proxy URLs</text>
+        <text x="730" y="445" text-anchor="middle" font-size="12" fill="#C62828">localhost:5001/proxy</text>
+        <text x="730" y="465" text-anchor="middle" font-size="12" fill="#C62828">+ original URL</text>
+
+        <path d="M 820 440 L 890 440" stroke="#666" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+
+        <!-- All Users Get Data -->
+        <rect x="910" y="400" width="180" height="80" rx="10" fill="#E8F5E9" stroke="#4CAF50" stroke-width="2"/>
+        <text x="1000" y="435" text-anchor="middle" font-size="14" font-weight="bold" fill="#2E7D32">All Users</text>
+        <text x="1000" y="455" text-anchor="middle" font-size="12" fill="#2E7D32">Same Data</text>
+
+        <!-- BETTER: Direct URLs -->
+        <rect x="640" y="520" width="180" height="80" rx="10" fill="#E8F5E9" stroke="#4CAF50" stroke-width="3"/>
+        <text x="730" y="545" text-anchor="middle" font-size="12" font-weight="bold" fill="#2E7D32">BETTER: Direct URLs</text>
+        <text x="730" y="565" text-anchor="middle" font-size="12" fill="#2E7D32">Original M3U8</text>
+        <text x="730" y="585" text-anchor="middle" font-size="12" fill="#2E7D32">from IPTV providers</text>
+
+        <path d="M 550 480 L 620 560" stroke="#4CAF50" stroke-width="3" fill="none" stroke-dasharray="5,5" marker-end="url(#arrowhead)"/>
+        <path d="M 820 560 L 890 480" stroke="#4CAF50" stroke-width="3" fill="none" stroke-dasharray="5,5" marker-end="url(#arrowhead)"/>
+
+        <!-- Title -->
+        <text x="1000" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#333">VFootball Backend Process Flow</text>
+
+        <!-- Current Issue Box -->
+        <rect x="1200" y="350" width="300" height="200" rx="10" fill="#FFEBEE" stroke="#F44336" stroke-width="2"/>
+        <text x="1350" y="380" text-anchor="middle" font-size="16" font-weight="bold" fill="#C62828">CURRENT ISSUE</text>
+        <text x="1220" y="410" font-size="12" fill="#C62828">• HLS Proxy restreams everything</text>
+        <text x="1220" y="430" font-size="12" fill="#C62828">• All video traffic goes through your server</text>
+        <text x="1220" y="450" font-size="12" fill="#C62828">• Creates bandwidth bottleneck</text>
+        <text x="1220" y="470" font-size="12" fill="#C62828">• Slow for users</text>
+        <text x="1220" y="490" font-size="12" fill="#C62828">• Expensive for you</text>
+
+        <text x="1350" y="520" text-anchor="middle" font-size="14" font-weight="bold" fill="#2E7D32">SOLUTION</text>
+        <text x="1220" y="540" font-size="12" fill="#2E7D32">• Return direct M3U8 URLs to users</text>
+
+        <!-- Arrow marker definition -->
+        <defs>
+            <marker id="arrowhead" markerWidth="10" markerHeight="7"
+             refX="9" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#666" />
+            </marker>
+        </defs>
+    </svg>
+</body>
+</html>
