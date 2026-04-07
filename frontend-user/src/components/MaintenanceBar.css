@@ -1,0 +1,79 @@
+.maintenance-bar {
+  background: linear-gradient(90deg, #f59e0b, #d97706);
+  color: white;
+  padding: 8px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 2px solid #b45309;
+}
+
+.maintenance-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 20px;
+}
+
+.maintenance-icon {
+  display: flex;
+  align-items: center;
+  opacity: 0.9;
+}
+
+.maintenance-text {
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.maintenance-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Animation for the construction emoji */
+.maintenance-message::before {
+  content: '';
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .maintenance-content {
+    padding: 0 15px;
+  }
+  
+  .maintenance-text {
+    font-size: 13px;
+  }
+  
+  .maintenance-icon {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .maintenance-text {
+    font-size: 12px;
+  }
+  
+  .maintenance-message {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

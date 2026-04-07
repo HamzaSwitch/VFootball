@@ -1,0 +1,116 @@
+/* Header */
+.livescores-header {
+  background: #1c1e1d;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #1c1e1d;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-content {
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon {
+  width: 32px;
+  height: 32px;
+  background: #df2946;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Theme Toggle Button */
+.theme-toggle-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #303030;
+  background: #303030;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.theme-toggle-btn:hover {
+  background: #df2946;
+  color: white;
+  border-color: #df2946;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(223, 41, 70, 0.3);
+}
+
+.theme-toggle-btn:active {
+  transform: translateY(0);
+  transition: transform 0.1s ease;
+}
+
+.theme-icon {
+  transition: all 0.3s ease;
+  transform-origin: center;
+}
+
+.theme-toggle-btn:hover .theme-icon {
+  transform: rotate(20deg) scale(1.1);
+}
+
+/* Focus styles for accessibility */
+.theme-toggle-btn:focus {
+  outline: 2px solid #df2946;
+  outline-offset: 2px;
+}
+
+/* Remove default button styles */
+.theme-toggle-btn {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Light Theme Overrides */
+[data-theme="light"] .livescores-header {
+  background: #f8f9fa;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+[data-theme="light"] .logo-text {
+  color: #212529;
+}
+
+[data-theme="light"] .theme-toggle-btn {
+  background: #e9ecef;
+  border: 1px solid #dee2e6;
+  color: #212529;
+}

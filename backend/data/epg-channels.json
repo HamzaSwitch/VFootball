@@ -1,0 +1,3221 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2025-10-05",
+  "totalChannels": 200,
+  "channels": [
+    {
+      "id": 1,
+      "epgId": "7673",
+      "name": "Sky Sports Main Event HD",
+      "searchKeywords": [
+        "UK-Sky Sports Main Event",
+        "UK-Sky Sports Main Event HD",
+        "Sky Sports Main Event",
+        "UK: SKY SPORTS MAIN EVENT HD"
+      ],
+      "region": "UK",
+      "tier": 1,
+      "leagues": [
+        "Premier League",
+        "Champions League",
+        "Boxing",
+        "Cricket"
+      ],
+      "excludeKeywords": [
+        "DE:",
+        "IT:",
+        "NZ:",
+        "Arena"
+      ]
+    },
+    {
+      "id": 2,
+      "epgId": "6958",
+      "name": "Sky Sports Premier League HD",
+      "searchKeywords": [
+        "UK-Sky Sports Premier League",
+        "Sky Sports Premier League",
+        "UK: SKY SPORTS PREMIER LEAGUE HD"
+      ],
+      "region": "UK",
+      "tier": 1,
+      "leagues": [
+        "Premier League"
+      ],
+      "excludeKeywords": [
+        "DE:",
+        "IT:",
+        "Hub Premier"
+      ]
+    },
+    {
+      "id": 3,
+      "epgId": "5791",
+      "name": "Sky Sports Football HD",
+      "searchKeywords": [
+        "UK-Sky Sports Football HD",
+        "Sky Sports Football",
+        "UK: SKY SPORTS FOOTBALL HD"
+      ],
+      "region": "UK",
+      "tier": 1,
+      "leagues": [
+        "EFL Championship",
+        "Scottish Premiership"
+      ],
+      "excludeKeywords": [
+        "IT:",
+        "DE:"
+      ]
+    },
+    {
+      "id": 4,
+      "epgId": "55773",
+      "name": "beIN Sports 1 HD (MENA)",
+      "searchKeywords": [
+        "Ar-B_SPORT1",
+        "B_Sports_HD1",
+        "beIN.1.4K",
+        "beIN Sports 1",
+        "beIN Sports 1 Premium"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "La Liga",
+        "Ligue 1",
+        "Serie A"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "UK:",
+        "US:",
+        "Turkey",
+        "PT:",
+        "Eleven",
+        "English"
+      ]
+    },
+    {
+      "id": 5,
+      "epgId": "4146",
+      "name": "beIN Sports 2 HD (MENA)",
+      "searchKeywords": [
+        "Ar-B_SPORT2",
+        "B_Sports_HD2",
+        "beIN.2.4K",
+        "beIN Sports 2",
+        "beIN Sports 2 Premium"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "La Liga",
+        "Ligue 1"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "UK:",
+        "US:",
+        "Turkey",
+        "PT:",
+        "English"
+      ]
+    },
+    {
+      "id": 6,
+      "epgId": "3118",
+      "name": "beIN Sports 3 HD (MENA)",
+      "searchKeywords": [
+        "Ar-B_SPORT3",
+        "B_Sports_HD3",
+        "beIN.3.4K",
+        "beIN Sports 3",
+        "beIN Sports Premium 3"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "Serie A",
+        "Bundesliga"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "UK:",
+        "US:",
+        "Turkey",
+        "PT:",
+        "English"
+      ]
+    },
+    {
+      "id": 7,
+      "epgId": "410409",
+      "name": "beIN Sports 4 HD (MENA)",
+      "searchKeywords": [
+        "Ar-B_SPORT4",
+        "B_Sports_HD4",
+        "beIN.4.4K",
+        "beIN Sports 4"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "Premier League",
+        "Champions League"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "UK:",
+        "US:",
+        "Turkey",
+        "PT:",
+        "English"
+      ]
+    },
+    {
+      "id": 8,
+      "epgId": "410410",
+      "name": "beIN Sports 5 HD (MENA)",
+      "searchKeywords": [
+        "Ar-B_SPORT5",
+        "B_Sports_HD5",
+        "beIN.5.4K",
+        "beIN Sports 5"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "La Liga",
+        "Serie A"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "UK:",
+        "US:",
+        "Turkey",
+        "PT:",
+        "English"
+      ]
+    },
+    {
+      "id": 9,
+      "epgId": "410411",
+      "name": "beIN Sports 6 HD (MENA)",
+      "searchKeywords": [
+        "Ar-B_SPORT6",
+        "B_Sports_HD6",
+        "beIN.6.4K",
+        "beIN Sports 6"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "Bundesliga",
+        "Ligue 1"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "UK:",
+        "US:",
+        "Turkey",
+        "PT:",
+        "English"
+      ]
+    },
+    {
+      "id": 10,
+      "epgId": "2580",
+      "name": "beIN Sports 7 HD (MENA)",
+      "searchKeywords": [
+        "Ar-B_SPORT7",
+        "B_Sports_HD7",
+        "beIN.7.4K",
+        "beIN Sports 7"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "Various"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "UK:",
+        "US:",
+        "Turkey",
+        "PT:",
+        "English"
+      ]
+    },
+    {
+      "id": 11,
+      "epgId": null,
+      "name": "beIN Sports Premium 1 HD",
+      "searchKeywords": [
+        "beIN Sports 1 Premium",
+        "beIN.8.4K",
+        "Ar-B_SPORT_P1"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "Premier League",
+        "Champions League"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "Turkey",
+        "English"
+      ]
+    },
+    {
+      "id": 12,
+      "epgId": null,
+      "name": "beIN Sports Premium 2 HD",
+      "searchKeywords": [
+        "beIN Sports 2 Premium",
+        "beIN.9.4K",
+        "Ar-B_SPORT_P2"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "Champions League",
+        "Europa League"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "Turkey",
+        "English"
+      ]
+    },
+    {
+      "id": 13,
+      "epgId": null,
+      "name": "beIN Sports Premium 3 HD",
+      "searchKeywords": [
+        "beIN Sports Premium 3",
+        "beIN Sports 3 Premium",
+        "Ar-B_SPORT_P3"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "Europa League"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "Turkey",
+        "English"
+      ]
+    },
+    {
+      "id": 14,
+      "epgId": null,
+      "name": "beIN Sports English 1",
+      "searchKeywords": [
+        "beIN.English.1.FHD",
+        "beIN.English.1.SD",
+        "beIN.English.1.4K",
+        "beIN-SPORTS 1 English"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "Premier League"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "Turkey",
+        "US:",
+        "AR|"
+      ]
+    },
+    {
+      "id": 15,
+      "epgId": null,
+      "name": "beIN Sports English 2",
+      "searchKeywords": [
+        "beIN.English.2.FHD",
+        "beIN.English.2.SD",
+        "beIN.English.2.4K",
+        "beIN-SPORTS 2 English"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "Premier League"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "Turkey",
+        "US:",
+        "AR|"
+      ]
+    },
+    {
+      "id": 16,
+      "epgId": null,
+      "name": "beIN Sports English 3",
+      "searchKeywords": [
+        "beIN.English.3.FHD",
+        "beIN.English.3.HD",
+        "beIN.English.3.SD",
+        "beIN.English.3.4K",
+        "beIN-SPORTS 3 English"
+      ],
+      "region": "MENA",
+      "tier": 1,
+      "leagues": [
+        "Premier League"
+      ],
+      "excludeKeywords": [
+        "FR:",
+        "Turkey",
+        "US:",
+        "AR|"
+      ]
+    },
+    {
+      "id": 17,
+      "epgId": "51580",
+      "name": "beIN Sports USA",
+      "searchKeywords": [
+        "beIN Sports USA",
+        "BEIN SPORTS US",
+        "beIN USA HD",
+        "beIN Sports US"
+      ],
+      "region": "USA",
+      "tier": 1,
+      "leagues": [
+        "La Liga",
+        "Ligue 1",
+        "Copa Libertadores"
+      ]
+    },
+    {
+      "id": 18,
+      "epgId": "413152",
+      "name": "beIN Sports XTRA USA",
+      "searchKeywords": [
+        "beIN XTRA",
+        "BEIN SPORTS XTRA",
+        "beIN Sports XTRA USA",
+        "beIN XTRA USA"
+      ],
+      "region": "USA",
+      "tier": 1,
+      "leagues": [
+        "La Liga",
+        "Ligue 1"
+      ]
+    },
+    {
+      "id": 19,
+      "epgId": "453376",
+      "name": "beIN Sports France 1",
+      "searchKeywords": [
+        "beIN Sports 1 France",
+        "BEIN SPORTS 1 FR",
+        "beIN FR 1",
+        "beIN Sports France"
+      ],
+      "region": "France",
+      "tier": 1,
+      "leagues": [
+        "Ligue 1",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 20,
+      "epgId": "453366",
+      "name": "beIN Sports France 2",
+      "searchKeywords": [
+        "beIN Sports 2 France",
+        "BEIN SPORTS 2 FR",
+        "beIN FR 2"
+      ],
+      "region": "France",
+      "tier": 1,
+      "leagues": [
+        "Ligue 1",
+        "La Liga"
+      ]
+    },
+    {
+      "id": 21,
+      "epgId": "372290",
+      "name": "beIN Sports France 3",
+      "searchKeywords": [
+        "beIN Sports 3 France",
+        "BEIN SPORTS 3 FR",
+        "beIN FR 3"
+      ],
+      "region": "France",
+      "tier": 1,
+      "leagues": [
+        "Serie A",
+        "Bundesliga"
+      ]
+    },
+    {
+      "id": 22,
+      "epgId": "178685",
+      "name": "beIN Sports Australia",
+      "searchKeywords": [
+        "beIN Sports Australia",
+        "BEIN SPORTS AU",
+        "beIN Australia",
+        "beIN Sports AUS"
+      ],
+      "region": "Australia",
+      "tier": 1,
+      "leagues": [
+        "La Liga",
+        "Serie A",
+        "Ligue 1"
+      ]
+    },
+    {
+      "id": 23,
+      "epgId": "413152",
+      "name": "beIN Sports Turkey",
+      "searchKeywords": [
+        "beIN Sports Turkey",
+        "BEIN SPORTS TR",
+        "beIN Turkey",
+        "beIN Sports Türkiye"
+      ],
+      "region": "Turkey",
+      "tier": 1,
+      "leagues": [
+        "La Liga",
+        "Serie A",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 24,
+      "epgId": "212821",
+      "name": "Sky Sport Bundesliga (Germany)",
+      "searchKeywords": [
+        "Sky Sport Bundesliga",
+        "SKY BUNDESLIGA",
+        "Sky Bundesliga HD",
+        "Sky Sport BL"
+      ],
+      "region": "Germany",
+      "tier": 1,
+      "leagues": [
+        "Bundesliga"
+      ]
+    },
+    {
+      "id": 25,
+      "epgId": "463516",
+      "name": "Sky Sport Bundesliga 2",
+      "searchKeywords": [
+        "Sky Sport Bundesliga 2",
+        "SKY BUNDESLIGA 2",
+        "Sky BL 2",
+        "Sky Sport BL2"
+      ],
+      "region": "Germany",
+      "tier": 1,
+      "leagues": [
+        "Bundesliga"
+      ]
+    },
+    {
+      "id": 26,
+      "epgId": "438448",
+      "name": "Sky Sport Austria",
+      "searchKeywords": [
+        "Sky Sport Austria",
+        "SKY AUSTRIA",
+        "Sky Austria HD",
+        "Sky Sport AT"
+      ],
+      "region": "Austria",
+      "tier": 1,
+      "leagues": [
+        "Austrian Bundesliga",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 27,
+      "epgId": "10634",
+      "name": "Sky Sport Italy",
+      "searchKeywords": [
+        "Sky Sport Italy",
+        "SKY SPORT ITALIA",
+        "Sky Italia",
+        "Sky Sport IT"
+      ],
+      "region": "Italy",
+      "tier": 1,
+      "leagues": [
+        "Serie A",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 28,
+      "epgId": "76733",
+      "name": "Sky Sport New Zealand",
+      "searchKeywords": [
+        "Sky Sport NZ",
+        "SKY SPORT NEW ZEALAND",
+        "Sky NZ",
+        "Sky Sport New Zealand"
+      ],
+      "region": "New Zealand",
+      "tier": 1,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 29,
+      "epgId": "12233",
+      "name": "TNT Sports 1 UK",
+      "searchKeywords": [
+        "TNT Sports 1",
+        "TNT SPORTS 1 UK",
+        "BT Sport 1",
+        "TNT 1 UK"
+      ],
+      "region": "UK",
+      "tier": 1,
+      "leagues": [
+        "Champions League",
+        "Europa League"
+      ]
+    },
+    {
+      "id": 30,
+      "epgId": "12235",
+      "name": "TNT Sports 2 UK",
+      "searchKeywords": [
+        "TNT Sports 2",
+        "TNT SPORTS 2 UK",
+        "BT Sport 2",
+        "TNT 2 UK"
+      ],
+      "region": "UK",
+      "tier": 1,
+      "leagues": [
+        "Champions League",
+        "Europa League"
+      ]
+    },
+    {
+      "id": 31,
+      "epgId": "12268",
+      "name": "TNT Sports 3 UK",
+      "searchKeywords": [
+        "TNT Sports 3",
+        "TNT SPORTS 3 UK",
+        "BT Sport 3",
+        "TNT 3 UK"
+      ],
+      "region": "UK",
+      "tier": 1,
+      "leagues": [
+        "Premier League",
+        "Serie A"
+      ]
+    },
+    {
+      "id": 32,
+      "epgId": "400478",
+      "name": "TNT Sports 4 UK",
+      "searchKeywords": [
+        "TNT Sports 4",
+        "TNT SPORTS 4 UK",
+        "BT Sport ESPN",
+        "TNT 4 UK"
+      ],
+      "region": "UK",
+      "tier": 1,
+      "leagues": [
+        "Bundesliga",
+        "Ligue 1"
+      ]
+    },
+    {
+      "id": 33,
+      "epgId": "400476",
+      "name": "TNT Sports Ultimate",
+      "searchKeywords": [
+        "TNT Sports Ultimate",
+        "TNT ULTIMATE",
+        "TNT Sports UHD",
+        "BT Sport Ultimate"
+      ],
+      "region": "UK",
+      "tier": 1,
+      "leagues": [
+        "Champions League"
+      ]
+    },
+    {
+      "id": 34,
+      "epgId": null,
+      "name": "Prime Video Sport UK",
+      "searchKeywords": [
+        "Prime Video Sport",
+        "AMAZON PRIME SPORT UK",
+        "Prime Sport UK",
+        "Amazon Prime Football"
+      ],
+      "region": "UK",
+      "tier": 1,
+      "leagues": [
+        "Premier League",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 35,
+      "epgId": null,
+      "name": "Prime Video USA",
+      "searchKeywords": [
+        "Prime Video USA",
+        "AMAZON PRIME USA",
+        "Prime Sport USA",
+        "Amazon Prime Sports"
+      ],
+      "region": "USA",
+      "tier": 1,
+      "leagues": [
+        "Premier League",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 36,
+      "epgId": null,
+      "name": "Prime Video Germany",
+      "searchKeywords": [
+        "Prime Video Germany",
+        "AMAZON PRIME DE",
+        "Prime Sport Germany",
+        "Amazon Prime Bundesliga"
+      ],
+      "region": "Germany",
+      "tier": 1,
+      "leagues": [
+        "Bundesliga",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 37,
+      "epgId": "451928",
+      "name": "DAZN 1",
+      "searchKeywords": [
+        "DAZN 1",
+        "DAZN1",
+        "DAZN HD",
+        "DAZN Sport 1"
+      ],
+      "region": "Multi-region",
+      "tier": 1,
+      "leagues": [
+        "Serie A",
+        "La Liga",
+        "Bundesliga",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 38,
+      "epgId": "451927",
+      "name": "DAZN 2",
+      "searchKeywords": [
+        "DAZN 2",
+        "DAZN2",
+        "DAZN Sport 2"
+      ],
+      "region": "Multi-region",
+      "tier": 1,
+      "leagues": [
+        "Serie A",
+        "La Liga",
+        "Bundesliga"
+      ]
+    },
+    {
+      "id": 39,
+      "epgId": "322490",
+      "name": "NBC Sports USA",
+      "searchKeywords": [
+        "NBC Sports",
+        "NBC SPORTS USA",
+        "NBC Sports HD",
+        "NBCSN"
+      ],
+      "region": "USA",
+      "tier": 1,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 40,
+      "epgId": null,
+      "name": "Peacock Premium",
+      "searchKeywords": [
+        "Peacock Premium",
+        "PEACOCK",
+        "Peacock Sports",
+        "NBC Peacock"
+      ],
+      "region": "USA",
+      "tier": 1,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 41,
+      "epgId": "427992",
+      "name": "USA Network",
+      "searchKeywords": [
+        "USA Network",
+        "USA NETWORK SPORTS",
+        "USA Sports"
+      ],
+      "region": "USA",
+      "tier": 2,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 42,
+      "epgId": "408622",
+      "name": "CBS Sports Network",
+      "searchKeywords": [
+        "CBS Sports",
+        "CBS SPORTS NETWORK",
+        "CBS SN"
+      ],
+      "region": "USA",
+      "tier": 2,
+      "leagues": [
+        "Champions League",
+        "Serie A"
+      ]
+    },
+    {
+      "id": 43,
+      "epgId": null,
+      "name": "Paramount+ Sports",
+      "searchKeywords": [
+        "Paramount Plus",
+        "PARAMOUNT SPORTS",
+        "Paramount+ Soccer"
+      ],
+      "region": "USA",
+      "tier": 2,
+      "leagues": [
+        "Champions League",
+        "Serie A"
+      ]
+    },
+    {
+      "id": 44,
+      "epgId": "408636",
+      "name": "ESPN USA",
+      "searchKeywords": [
+        "US: ESPN",
+        "ESPN USA",
+        "US-ESPN"
+      ],
+      "region": "USA",
+      "tier": 2,
+      "leagues": [
+        "Bundesliga",
+        "La Liga"
+      ],
+      "excludeKeywords": [
+        "UK:",
+        "BR:",
+        "AR|",
+        "MEX:"
+      ]
+    },
+    {
+      "id": 45,
+      "epgId": "447031",
+      "name": "ESPN2",
+      "searchKeywords": [
+        "ESPN2",
+        "ESPN 2",
+        "ESPN2 USA"
+      ],
+      "region": "USA",
+      "tier": 2,
+      "leagues": [
+        "Bundesliga",
+        "MLS"
+      ]
+    },
+    {
+      "id": 46,
+      "epgId": "418725",
+      "name": "ESPN+ USA",
+      "searchKeywords": [
+        "ESPN Plus",
+        "ESPN+",
+        "ESPN Plus USA"
+      ],
+      "region": "USA",
+      "tier": 2,
+      "leagues": [
+        "Bundesliga",
+        "La Liga",
+        "Serie A"
+      ]
+    },
+    {
+      "id": 47,
+      "epgId": "415585",
+      "name": "Fox Sports 1",
+      "searchKeywords": [
+        "Fox Sports 1",
+        "FS1",
+        "FOX SPORTS 1 USA"
+      ],
+      "region": "USA",
+      "tier": 2,
+      "leagues": [
+        "Champions League",
+        "Europa League"
+      ]
+    },
+    {
+      "id": 48,
+      "epgId": "415584",
+      "name": "Fox Sports 2",
+      "searchKeywords": [
+        "Fox Sports 2",
+        "FS2",
+        "FOX SPORTS 2 USA"
+      ],
+      "region": "USA",
+      "tier": 2,
+      "leagues": [
+        "Bundesliga",
+        "Serie A"
+      ]
+    },
+    {
+      "id": 49,
+      "epgId": "197537",
+      "name": "Univision Deportes",
+      "searchKeywords": [
+        "Univision Deportes",
+        "UNIVISION",
+        "Univision Sports"
+      ],
+      "region": "USA",
+      "tier": 2,
+      "leagues": [
+        "Liga MX",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 50,
+      "epgId": "427994",
+      "name": "TUDN USA",
+      "searchKeywords": [
+        "TUDN",
+        "TUDN USA",
+        "Univision TUDN"
+      ],
+      "region": "USA",
+      "tier": 2,
+      "leagues": [
+        "Liga MX",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 51,
+      "epgId": "408644",
+      "name": "Fubo Sports Network",
+      "searchKeywords": [
+        "Fubo Sports",
+        "FUBO",
+        "Fubo Sports Network"
+      ],
+      "region": "USA",
+      "tier": 2,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 52,
+      "epgId": "7592",
+      "name": "TSN 1 Canada",
+      "searchKeywords": [
+        "TSN 1",
+        "TSN1 CANADA",
+        "TSN Canada"
+      ],
+      "region": "Canada",
+      "tier": 2,
+      "leagues": [
+        "Champions League",
+        "Premier League"
+      ]
+    },
+    {
+      "id": 53,
+      "epgId": "6721",
+      "name": "TSN 2 Canada",
+      "searchKeywords": [
+        "TSN 2",
+        "TSN2 CANADA",
+        "TSN 2 HD"
+      ],
+      "region": "Canada",
+      "tier": 2,
+      "leagues": [
+        "Champions League",
+        "MLS"
+      ]
+    },
+    {
+      "id": 54,
+      "epgId": "409249",
+      "name": "Sportsnet World Canada",
+      "searchKeywords": [
+        "Sportsnet World",
+        "SPORTSNET WORLD",
+        "SN World"
+      ],
+      "region": "Canada",
+      "tier": 2,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 55,
+      "epgId": "406588",
+      "name": "DAZN Canada",
+      "searchKeywords": [
+        "DAZN Canada",
+        "DAZN CA",
+        "DAZN CAN"
+      ],
+      "region": "Canada",
+      "tier": 2,
+      "leagues": [
+        "Champions League",
+        "Premier League"
+      ]
+    },
+    {
+      "id": 56,
+      "epgId": "406566",
+      "name": "Movistar LaLiga (Spain)",
+      "searchKeywords": [
+        "Movistar LaLiga",
+        "MOVISTAR LA LIGA",
+        "M. LaLiga"
+      ],
+      "region": "Spain",
+      "tier": 2,
+      "leagues": [
+        "La Liga"
+      ]
+    },
+    {
+      "id": 57,
+      "epgId": null,
+      "name": "Movistar Liga de Campeones",
+      "searchKeywords": [
+        "Movistar Champions",
+        "MOVISTAR LIGA DE CAMPEONES",
+        "M. Liga Campeones"
+      ],
+      "region": "Spain",
+      "tier": 2,
+      "leagues": [
+        "Champions League"
+      ]
+    },
+    {
+      "id": 58,
+      "epgId": "406588",
+      "name": "DAZN LaLiga (Spain)",
+      "searchKeywords": [
+        "ES: DAZN LaLiga",
+        "DAZN LaLiga",
+        "ES-DAZN LaLiga"
+      ],
+      "region": "Spain",
+      "tier": 2,
+      "leagues": [
+        "La Liga"
+      ],
+      "excludeKeywords": [
+        "UK:",
+        "DE:",
+        "IT:"
+      ]
+    },
+    {
+      "id": 59,
+      "epgId": null,
+      "name": "DAZN 1 Spain",
+      "searchKeywords": [
+        "DAZN 1 Spain",
+        "DAZN1 ES",
+        "DAZN España"
+      ],
+      "region": "Spain",
+      "tier": 2,
+      "leagues": [
+        "La Liga",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 60,
+      "epgId": null,
+      "name": "DAZN 2 Spain",
+      "searchKeywords": [
+        "DAZN 2 Spain",
+        "DAZN2 ES"
+      ],
+      "region": "Spain",
+      "tier": 2,
+      "leagues": [
+        "La Liga"
+      ]
+    },
+    {
+      "id": 61,
+      "epgId": "55745",
+      "name": "GOL TV Spain",
+      "searchKeywords": [
+        "GOL TV",
+        "GOL SPAIN",
+        "Gol Television"
+      ],
+      "region": "Spain",
+      "tier": 2,
+      "leagues": [
+        "La Liga 2"
+      ]
+    },
+    {
+      "id": 62,
+      "epgId": "390178",
+      "name": "Sport TV 1 Portugal",
+      "searchKeywords": [
+        "Sport TV 1",
+        "SPORT TV1 PORTUGAL",
+        "SportTV1"
+      ],
+      "region": "Portugal",
+      "tier": 2,
+      "leagues": [
+        "Primeira Liga",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 63,
+      "epgId": "390181",
+      "name": "Sport TV 2 Portugal",
+      "searchKeywords": [
+        "Sport TV 2",
+        "SPORT TV2 PORTUGAL",
+        "SportTV2"
+      ],
+      "region": "Portugal",
+      "tier": 2,
+      "leagues": [
+        "Primeira Liga"
+      ]
+    },
+    {
+      "id": 64,
+      "epgId": "390191",
+      "name": "Sport TV 3 Portugal",
+      "searchKeywords": [
+        "Sport TV 3",
+        "SPORT TV3 PORTUGAL",
+        "SportTV3"
+      ],
+      "region": "Portugal",
+      "tier": 2,
+      "leagues": [
+        "Primeira Liga"
+      ]
+    },
+    {
+      "id": 65,
+      "epgId": "6338",
+      "name": "Eleven Sports 1 Portugal",
+      "searchKeywords": [
+        "Eleven Sports 1",
+        "ELEVEN 1 PT",
+        "11 Sports 1 Portugal"
+      ],
+      "region": "Portugal",
+      "tier": 2,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 66,
+      "epgId": "459188",
+      "name": "Canal+ Foot France",
+      "searchKeywords": [
+        "Canal Plus Foot",
+        "CANAL+ FOOT",
+        "Canal+ Football"
+      ],
+      "region": "France",
+      "tier": 2,
+      "leagues": [
+        "Ligue 1"
+      ]
+    },
+    {
+      "id": 67,
+      "epgId": "76785",
+      "name": "Canal+ Sport France",
+      "searchKeywords": [
+        "Canal Plus Sport",
+        "CANAL+ SPORT FRANCE",
+        "Canal+ Sport"
+      ],
+      "region": "France",
+      "tier": 2,
+      "leagues": [
+        "Ligue 1",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 68,
+      "epgId": "54815",
+      "name": "RMC Sport 1 France",
+      "searchKeywords": [
+        "RMC Sport 1",
+        "RMC SPORT 1 FRANCE",
+        "RMC1"
+      ],
+      "region": "France",
+      "tier": 2,
+      "leagues": [
+        "Premier League",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 69,
+      "epgId": "430107",
+      "name": "RMC Sport 2 France",
+      "searchKeywords": [
+        "RMC Sport 2",
+        "RMC SPORT 2 FRANCE",
+        "RMC2"
+      ],
+      "region": "France",
+      "tier": 2,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 70,
+      "epgId": "7296",
+      "name": "Telefoot France",
+      "searchKeywords": [
+        "Telefoot",
+        "TELEFOOT FRANCE",
+        "TeleFoot Stadium"
+      ],
+      "region": "France",
+      "tier": 2,
+      "leagues": [
+        "Ligue 1"
+      ]
+    },
+    {
+      "id": 71,
+      "epgId": "403251",
+      "name": "Sky Sport 1 Germany",
+      "searchKeywords": [
+        "Sky Sport 1 DE",
+        "SKY SPORT 1 GERMANY",
+        "Sky Sport 1 Deutschland"
+      ],
+      "region": "Germany",
+      "tier": 2,
+      "leagues": [
+        "Bundesliga"
+      ]
+    },
+    {
+      "id": 72,
+      "epgId": "403256",
+      "name": "Sky Sport 2 Germany",
+      "searchKeywords": [
+        "Sky Sport 2 DE",
+        "SKY SPORT 2 GERMANY",
+        "Sky Sport 2 Deutschland"
+      ],
+      "region": "Germany",
+      "tier": 2,
+      "leagues": [
+        "Bundesliga"
+      ]
+    },
+    {
+      "id": 73,
+      "epgId": null,
+      "name": "DAZN 1 Germany",
+      "searchKeywords": [
+        "DAZN 1 Germany",
+        "DAZN1 DE",
+        "DAZN Deutschland 1"
+      ],
+      "region": "Germany",
+      "tier": 2,
+      "leagues": [
+        "Bundesliga",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 74,
+      "epgId": null,
+      "name": "DAZN 2 Germany",
+      "searchKeywords": [
+        "DAZN 2 Germany",
+        "DAZN2 DE",
+        "DAZN Deutschland 2"
+      ],
+      "region": "Germany",
+      "tier": 2,
+      "leagues": [
+        "Bundesliga"
+      ]
+    },
+    {
+      "id": 75,
+      "epgId": "76659",
+      "name": "Sport1 Germany",
+      "searchKeywords": [
+        "Sport1",
+        "SPORT1 GERMANY",
+        "Sport1 Deutschland"
+      ],
+      "region": "Germany",
+      "tier": 2,
+      "leagues": [
+        "Bundesliga 2"
+      ]
+    },
+    {
+      "id": 76,
+      "epgId": "435407",
+      "name": "Sky Calcio 1 Italy",
+      "searchKeywords": [
+        "Sky Calcio 1",
+        "SKY CALCIO 1 ITALY",
+        "Sky Sport Calcio"
+      ],
+      "region": "Italy",
+      "tier": 2,
+      "leagues": [
+        "Serie A"
+      ]
+    },
+    {
+      "id": 77,
+      "epgId": null,
+      "name": "Sky Calcio 2 Italy",
+      "searchKeywords": [
+        "Sky Calcio 2",
+        "SKY CALCIO 2 ITALY"
+      ],
+      "region": "Italy",
+      "tier": 2,
+      "leagues": [
+        "Serie A"
+      ]
+    },
+    {
+      "id": 78,
+      "epgId": null,
+      "name": "DAZN Serie A 1",
+      "searchKeywords": [
+        "DAZN Serie A",
+        "DAZN SERIE A 1",
+        "DAZN Italy 1"
+      ],
+      "region": "Italy",
+      "tier": 2,
+      "leagues": [
+        "Serie A"
+      ]
+    },
+    {
+      "id": 79,
+      "epgId": null,
+      "name": "DAZN Serie A 2",
+      "searchKeywords": [
+        "DAZN Serie A 2",
+        "DAZN ITALY 2"
+      ],
+      "region": "Italy",
+      "tier": 2,
+      "leagues": [
+        "Serie A"
+      ]
+    },
+    {
+      "id": 80,
+      "epgId": "392165",
+      "name": "Rai Sport Italy",
+      "searchKeywords": [
+        "Rai Sport",
+        "RAI SPORT ITALY",
+        "Rai Sport HD"
+      ],
+      "region": "Italy",
+      "tier": 2,
+      "leagues": [
+        "Serie A",
+        "National Team"
+      ]
+    },
+    {
+      "id": 81,
+      "epgId": "451051",
+      "name": "SuperSport Premier League (Africa)",
+      "searchKeywords": [
+        "SuperSport Premier League",
+        "SUPERSPORT PL",
+        "SuperSport EPL"
+      ],
+      "region": "Africa",
+      "tier": 2,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 82,
+      "epgId": "422295",
+      "name": "SuperSport La Liga",
+      "searchKeywords": [
+        "SuperSport La Liga",
+        "SUPERSPORT LALIGA",
+        "SS La Liga"
+      ],
+      "region": "Africa",
+      "tier": 2,
+      "leagues": [
+        "La Liga"
+      ]
+    },
+    {
+      "id": 83,
+      "epgId": "450846",
+      "name": "SuperSport Football",
+      "searchKeywords": [
+        "SuperSport Football",
+        "SS Football",
+        "SSport Football"
+      ],
+      "region": "Africa",
+      "tier": 2,
+      "leagues": [
+        "Champions League",
+        "Europa League"
+      ],
+      "excludeKeywords": [
+        "UK:",
+        "Sky"
+      ]
+    },
+    {
+      "id": 84,
+      "epgId": "422313",
+      "name": "SuperSport Variety 1",
+      "searchKeywords": [
+        "SuperSport Variety 1",
+        "SUPERSPORT VARIETY 1",
+        "SS Variety 1"
+      ],
+      "region": "Africa",
+      "tier": 2,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 85,
+      "epgId": "442181",
+      "name": "SuperSport Variety 2",
+      "searchKeywords": [
+        "SuperSport Variety 2",
+        "SUPERSPORT VARIETY 2",
+        "SS Variety 2"
+      ],
+      "region": "Africa",
+      "tier": 2,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 86,
+      "epgId": null,
+      "name": "Canal+ Sport 1 Africa",
+      "searchKeywords": [
+        "Canal Plus Sport 1 Africa",
+        "CANAL+ SPORT 1 AFRICA",
+        "C+ Sport 1 AF"
+      ],
+      "region": "Africa",
+      "tier": 2,
+      "leagues": [
+        "Ligue 1",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 87,
+      "epgId": "431608",
+      "name": "StarTimes Sports Premium",
+      "searchKeywords": [
+        "StarTimes Sports Premium",
+        "STARTIMES PREMIUM",
+        "ST Sports Premium"
+      ],
+      "region": "Africa",
+      "tier": 2,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 88,
+      "epgId": null,
+      "name": "ESPN Mexico",
+      "searchKeywords": [
+        "ESPN Mexico",
+        "ESPN MEX",
+        "ESPN MX"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Liga MX",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 89,
+      "epgId": "447031",
+      "name": "ESPN 2 Mexico",
+      "searchKeywords": [
+        "ESPN 2 Mexico",
+        "ESPN2 MEX",
+        "ESPN2 MX"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Liga MX"
+      ]
+    },
+    {
+      "id": 90,
+      "epgId": null,
+      "name": "ESPN 3 Mexico",
+      "searchKeywords": [
+        "ESPN 3 Mexico",
+        "ESPN3 MEX"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Liga MX"
+      ]
+    },
+    {
+      "id": 91,
+      "epgId": "415585",
+      "name": "Fox Sports Mexico",
+      "searchKeywords": [
+        "Fox Sports Mexico",
+        "FOX SPORTS MEX",
+        "FS Mexico"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Liga MX",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 92,
+      "epgId": "415584",
+      "name": "Fox Sports 2 Mexico",
+      "searchKeywords": [
+        "Fox Sports 2 Mexico",
+        "FOX SPORTS 2 MEX",
+        "FS2 Mexico"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Liga MX"
+      ]
+    },
+    {
+      "id": 93,
+      "epgId": "427992",
+      "name": "Claro Sports",
+      "searchKeywords": [
+        "Claro Sports",
+        "CLARO SPORTS LATAM",
+        "Claro Deportes"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Copa Libertadores",
+        "Liga MX"
+      ]
+    },
+    {
+      "id": 94,
+      "epgId": "431630",
+      "name": "TyC Sports Argentina",
+      "searchKeywords": [
+        "TyC Sports",
+        "TYC SPORTS ARGENTINA",
+        "TyC Sports HD"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Argentine League",
+        "Copa Libertadores"
+      ]
+    },
+    {
+      "id": 95,
+      "epgId": null,
+      "name": "ESPN Argentina",
+      "searchKeywords": [
+        "ESPN Argentina",
+        "ESPN AR",
+        "ESPN ARG"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Argentine League",
+        "Copa Libertadores"
+      ]
+    },
+    {
+      "id": 96,
+      "epgId": "415585",
+      "name": "Fox Sports Argentina",
+      "searchKeywords": [
+        "Fox Sports Argentina",
+        "FOX SPORTS AR",
+        "FS Argentina"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Copa Libertadores"
+      ]
+    },
+    {
+      "id": 97,
+      "epgId": null,
+      "name": "ESPN Brazil",
+      "searchKeywords": [
+        "ESPN Brazil",
+        "ESPN BR",
+        "ESPN Brasil"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Brasileirao",
+        "Copa Libertadores"
+      ]
+    },
+    {
+      "id": 98,
+      "epgId": "447031",
+      "name": "ESPN 2 Brazil",
+      "searchKeywords": [
+        "ESPN 2 Brazil",
+        "ESPN2 BR",
+        "ESPN2 Brasil"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Brasileirao"
+      ]
+    },
+    {
+      "id": 99,
+      "epgId": "4085",
+      "name": "SporTV Brazil",
+      "searchKeywords": [
+        "SporTV",
+        "SPORTV BRAZIL",
+        "SporTV Brasil"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Brasileirao"
+      ]
+    },
+    {
+      "id": 100,
+      "epgId": "171904",
+      "name": "SporTV 2 Brazil",
+      "searchKeywords": [
+        "SporTV 2",
+        "SPORTV2 BRAZIL",
+        "SporTV2 Brasil"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Brasileirao"
+      ]
+    },
+    {
+      "id": 101,
+      "epgId": "459126",
+      "name": "Premiere Clubes Brazil",
+      "searchKeywords": [
+        "Premiere Clubes",
+        "PREMIERE BRAZIL",
+        "Premiere FC"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Brasileirao"
+      ]
+    },
+    {
+      "id": 102,
+      "epgId": "2580",
+      "name": "Win Sports Colombia",
+      "searchKeywords": [
+        "Win Sports",
+        "WIN SPORTS COLOMBIA",
+        "WinSports+"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Colombian League"
+      ]
+    },
+    {
+      "id": 103,
+      "epgId": "128532",
+      "name": "DirecTV Sports",
+      "searchKeywords": [
+        "DirecTV Sports",
+        "DIRECTV SPORTS LATAM",
+        "DTV Sports"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Copa Libertadores"
+      ]
+    },
+    {
+      "id": 104,
+      "epgId": "463825",
+      "name": "Star+ Sports",
+      "searchKeywords": [
+        "Star Plus Sports",
+        "STAR+ LATAM",
+        "StarPlus Soccer"
+      ],
+      "region": "Latin America",
+      "tier": 3,
+      "leagues": [
+        "Copa Libertadores"
+      ]
+    },
+    {
+      "id": 105,
+      "epgId": "3018",
+      "name": "Astro SuperSport (Malaysia)",
+      "searchKeywords": [
+        "Astro SuperSport",
+        "ASTRO SUPERSPORT",
+        "Astro SS"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 106,
+      "epgId": "3018",
+      "name": "Astro SuperSport 2",
+      "searchKeywords": [
+        "Astro SuperSport 2",
+        "ASTRO SS2",
+        "Astro SS 2"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 107,
+      "epgId": "463825",
+      "name": "Star Sports 1 India",
+      "searchKeywords": [
+        "Star Sports 1",
+        "STAR SPORTS 1 INDIA",
+        "SS1 India"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 108,
+      "epgId": "464015",
+      "name": "Star Sports 2 India",
+      "searchKeywords": [
+        "Star Sports 2",
+        "STAR SPORTS 2 INDIA",
+        "SS2 India"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "La Liga",
+        "Bundesliga"
+      ]
+    },
+    {
+      "id": 109,
+      "epgId": "463908",
+      "name": "Sony Ten 1 India",
+      "searchKeywords": [
+        "Sony Ten 1",
+        "SONY TEN 1 INDIA",
+        "Sony Sports 1"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "Serie A"
+      ]
+    },
+    {
+      "id": 110,
+      "epgId": "463908",
+      "name": "Sony Ten 2 India",
+      "searchKeywords": [
+        "Sony Ten 2",
+        "SONY TEN 2 INDIA",
+        "Sony Sports 2"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "La Liga"
+      ]
+    },
+    {
+      "id": 111,
+      "epgId": "464385",
+      "name": "JioTV Sports",
+      "searchKeywords": [
+        "JioTV Sports",
+        "JIO SPORTS",
+        "Jio Football"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 112,
+      "epgId": null,
+      "name": "beIN Sports 1 Thailand",
+      "searchKeywords": [
+        "beIN Sports 1 Thailand",
+        "BEIN 1 TH",
+        "beIN Thailand 1"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 113,
+      "epgId": null,
+      "name": "beIN Sports 2 Thailand",
+      "searchKeywords": [
+        "beIN Sports 2 Thailand",
+        "BEIN 2 TH",
+        "beIN Thailand 2"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "La Liga"
+      ]
+    },
+    {
+      "id": 114,
+      "epgId": "369344",
+      "name": "True Premier Football 1",
+      "searchKeywords": [
+        "True Premier Football 1",
+        "TRUE PL1",
+        "True PF1"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 115,
+      "epgId": "369344",
+      "name": "True Premier Football 2",
+      "searchKeywords": [
+        "True Premier Football 2",
+        "TRUE PL2",
+        "True PF2"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 116,
+      "epgId": "9122",
+      "name": "K+ PM Vietnam",
+      "searchKeywords": [
+        "K Plus PM",
+        "K+ PM VIETNAM",
+        "K+ Premier"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 117,
+      "epgId": null,
+      "name": "beIN Sports 1 Indonesia",
+      "searchKeywords": [
+        "beIN Sports 1 Indonesia",
+        "BEIN 1 ID",
+        "beIN Indonesia 1"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 118,
+      "epgId": null,
+      "name": "beIN Sports 2 Indonesia",
+      "searchKeywords": [
+        "beIN Sports 2 Indonesia",
+        "BEIN 2 ID",
+        "beIN Indonesia 2"
+      ],
+      "region": "Asia",
+      "tier": 3,
+      "leagues": [
+        "La Liga"
+      ]
+    },
+    {
+      "id": 119,
+      "epgId": "451037",
+      "name": "Optus Sport Australia",
+      "searchKeywords": [
+        "Optus Sport",
+        "OPTUS SPORT AUSTRALIA",
+        "Optus Sports"
+      ],
+      "region": "Australia",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 120,
+      "epgId": "12160",
+      "name": "Viaplay Sports 1",
+      "searchKeywords": [
+        "Viaplay Sports 1",
+        "VIAPLAY 1",
+        "Viaplay Football"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Premier League",
+        "Bundesliga"
+      ]
+    },
+    {
+      "id": 121,
+      "epgId": "12557",
+      "name": "Viaplay Sports 2",
+      "searchKeywords": [
+        "Viaplay Sports 2",
+        "VIAPLAY 2"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 122,
+      "epgId": "463668",
+      "name": "TV2 Sport Premium Norway",
+      "searchKeywords": [
+        "TV2 Sport Premium",
+        "TV2 SPORT NORWAY",
+        "TV2 Premium"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Premier League",
+        "Champions League"
+      ]
+    },
+    {
+      "id": 123,
+      "epgId": "7430",
+      "name": "C More Football Sweden",
+      "searchKeywords": [
+        "C More Football",
+        "CMORE SWEDEN",
+        "C More Soccer"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 124,
+      "epgId": "406806",
+      "name": "Ziggo Sport Select Netherlands",
+      "searchKeywords": [
+        "Ziggo Sport Select",
+        "ZIGGO SELECT",
+        "Ziggo Sport"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 125,
+      "epgId": null,
+      "name": "Ziggo Sport Voetbal",
+      "searchKeywords": [
+        "NL: Ziggo Sport Voetbal",
+        "Ziggo Sport Football"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Champions League"
+      ],
+      "excludeKeywords": [
+        "UK:",
+        "DE:",
+        "BE:"
+      ]
+    },
+    {
+      "id": 126,
+      "epgId": null,
+      "name": "Eleven Sports 1 Belgium",
+      "searchKeywords": [
+        "Eleven Sports 1 Belgium",
+        "ELEVEN 1 BE",
+        "11 Sports Belgium"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 127,
+      "epgId": null,
+      "name": "Eleven Sports 2 Belgium",
+      "searchKeywords": [
+        "Eleven Sports 2 Belgium",
+        "ELEVEN 2 BE"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Champions League"
+      ]
+    },
+    {
+      "id": 128,
+      "epgId": "6003",
+      "name": "Polsat Sport Premium Poland",
+      "searchKeywords": [
+        "Polsat Sport Premium",
+        "POLSAT PREMIUM",
+        "Polsat Sport"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 129,
+      "epgId": "459282",
+      "name": "Canal+ Sport Poland",
+      "searchKeywords": [
+        "Canal Plus Sport Poland",
+        "CANAL+ PL",
+        "C+ Sport Poland"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Champions League"
+      ]
+    },
+    {
+      "id": 130,
+      "epgId": "322490",
+      "name": "O2 Sport Czech Republic",
+      "searchKeywords": [
+        "O2 Sport",
+        "O2 SPORT CZECH",
+        "O2 TV Sport"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Champions League"
+      ]
+    },
+    {
+      "id": 131,
+      "epgId": "381850",
+      "name": "Arena Sport 1 Balkans",
+      "searchKeywords": [
+        "Arena Sport 1",
+        "ARENA SPORT 1 BALKANS",
+        "Arena Sport Premium"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Premier League",
+        "Serie A"
+      ]
+    },
+    {
+      "id": 132,
+      "epgId": "381848",
+      "name": "Arena Sport 2 Balkans",
+      "searchKeywords": [
+        "Arena Sport 2",
+        "ARENA SPORT 2 BALKANS"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Champions League"
+      ]
+    },
+    {
+      "id": 133,
+      "epgId": "6263",
+      "name": "Nova Sport Bulgaria",
+      "searchKeywords": [
+        "Nova Sport",
+        "NOVA SPORT BULGARIA",
+        "Nova Sports BG"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Champions League"
+      ]
+    },
+    {
+      "id": 134,
+      "epgId": "5800",
+      "name": "BT Sport Romania",
+      "searchKeywords": [
+        "BT Sport Romania",
+        "BT SPORT RO",
+        "BT Sport ROU"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Champions League"
+      ]
+    },
+    {
+      "id": 135,
+      "epgId": "9405",
+      "name": "Telekom Sport Romania",
+      "searchKeywords": [
+        "Telekom Sport Romania",
+        "TELEKOM RO",
+        "Telekom Sport"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Champions League"
+      ]
+    },
+    {
+      "id": 136,
+      "epgId": "451037",
+      "name": "Cosmote Sport Greece",
+      "searchKeywords": [
+        "Cosmote Sport",
+        "COSMOTE GREECE",
+        "Cosmote Sports"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Champions League"
+      ]
+    },
+    {
+      "id": 137,
+      "epgId": "444098",
+      "name": "S Sport Turkey",
+      "searchKeywords": [
+        "S Sport",
+        "S SPORT TURKEY",
+        "S Sport Plus"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Super Lig"
+      ]
+    },
+    {
+      "id": 138,
+      "epgId": "444115",
+      "name": "TRT Spor Turkey",
+      "searchKeywords": [
+        "TRT Spor",
+        "TRT SPORT TURKEY",
+        "TRT Sports"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Super Lig"
+      ]
+    },
+    {
+      "id": 139,
+      "epgId": "76624",
+      "name": "Match TV Russia",
+      "searchKeywords": [
+        "Match TV",
+        "MATCH TV RUSSIA",
+        "Match! TV"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Russian Premier League"
+      ]
+    },
+    {
+      "id": 140,
+      "epgId": "62227",
+      "name": "Setanta Sports 1 Russia",
+      "searchKeywords": [
+        "Setanta Sports 1",
+        "SETANTA 1 RUSSIA",
+        "Setanta 1 RU"
+      ],
+      "region": "Europe",
+      "tier": 3,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 141,
+      "epgId": "463825",
+      "name": "Abu Dhabi Sports 1",
+      "searchKeywords": [
+        "Abu Dhabi Sports 1",
+        "AD SPORTS 1",
+        "AbuDhabi Sports"
+      ],
+      "region": "MENA",
+      "tier": 3,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 142,
+      "epgId": "464015",
+      "name": "Abu Dhabi Sports 2",
+      "searchKeywords": [
+        "Abu Dhabi Sports 2",
+        "AD SPORTS 2"
+      ],
+      "region": "MENA",
+      "tier": 3,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 143,
+      "epgId": "128532",
+      "name": "Dubai Sports 1",
+      "searchKeywords": [
+        "Dubai Sports 1",
+        "DUBAI SPORTS 1",
+        "Dubai Sport"
+      ],
+      "region": "MENA",
+      "tier": 3,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 144,
+      "epgId": "6765",
+      "name": "KSA Sports 1",
+      "searchKeywords": [
+        "KSA Sports 1",
+        "KSA SPORTS",
+        "Saudi Sports 1"
+      ],
+      "region": "MENA",
+      "tier": 3,
+      "leagues": [
+        "Saudi Pro League"
+      ]
+    },
+    {
+      "id": 145,
+      "epgId": "423506",
+      "name": "KSA Sports 2",
+      "searchKeywords": [
+        "KSA Sports 2",
+        "SAUDI SPORTS 2"
+      ],
+      "region": "MENA",
+      "tier": 3,
+      "leagues": [
+        "Saudi Pro League"
+      ]
+    },
+    {
+      "id": 146,
+      "epgId": null,
+      "name": "Alkass Sports 1 Qatar",
+      "searchKeywords": [
+        "Alkass Sports 1",
+        "ALKASS 1",
+        "Al Kass 1"
+      ],
+      "region": "MENA",
+      "tier": 3,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 147,
+      "epgId": null,
+      "name": "Alkass Sports 2 Qatar",
+      "searchKeywords": [
+        "Alkass Sports 2",
+        "ALKASS 2",
+        "Al Kass 2"
+      ],
+      "region": "MENA",
+      "tier": 3,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 148,
+      "epgId": "423518",
+      "name": "SSC Sport 1 Saudi",
+      "searchKeywords": [
+        "SSC Sport 1",
+        "SSC 1 SAUDI",
+        "SSC Sports 1"
+      ],
+      "region": "MENA",
+      "tier": 3,
+      "leagues": [
+        "Saudi Pro League"
+      ]
+    },
+    {
+      "id": 149,
+      "epgId": "448621",
+      "name": "SSC Sport 2 Saudi",
+      "searchKeywords": [
+        "SSC Sport 2",
+        "SSC 2 SAUDI"
+      ],
+      "region": "MENA",
+      "tier": 3,
+      "leagues": [
+        "Saudi Pro League"
+      ]
+    },
+    {
+      "id": 150,
+      "epgId": "322490",
+      "name": "Nile Sport Egypt",
+      "searchKeywords": [
+        "Nile Sport",
+        "NILE SPORT EGYPT",
+        "Nile Sports"
+      ],
+      "region": "MENA",
+      "tier": 3,
+      "leagues": [
+        "Egyptian League"
+      ]
+    },
+    {
+      "id": 151,
+      "epgId": "6254",
+      "name": "Sky Sport Cricket UK",
+      "searchKeywords": [
+        "Sky Sports Cricket",
+        "SKY CRICKET",
+        "Sky Cricket HD"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Cricket"
+      ]
+    },
+    {
+      "id": 152,
+      "epgId": "6445",
+      "name": "Sky Sport Golf UK",
+      "searchKeywords": [
+        "Sky Sports Golf",
+        "SKY GOLF",
+        "Sky Golf HD"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Golf"
+      ]
+    },
+    {
+      "id": 153,
+      "epgId": "6317",
+      "name": "Sky Sport F1 UK",
+      "searchKeywords": [
+        "Sky Sports F1",
+        "SKY F1",
+        "Sky F1 HD"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Formula 1"
+      ]
+    },
+    {
+      "id": 154,
+      "epgId": "406918",
+      "name": "Sky Sport Arena UK",
+      "searchKeywords": [
+        "Sky Sports Arena",
+        "SKY ARENA",
+        "Sky Arena HD"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 155,
+      "epgId": "122800",
+      "name": "Sky Sport Mix UK",
+      "searchKeywords": [
+        "Sky Sports Mix",
+        "SKY MIX",
+        "Sky Mix HD"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 156,
+      "epgId": "9272",
+      "name": "Sky Sport Action UK",
+      "searchKeywords": [
+        "Sky Sports Action",
+        "SKY ACTION",
+        "Sky Action HD"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 157,
+      "epgId": "6819",
+      "name": "Eurosport 1 UK",
+      "searchKeywords": [
+        "Eurosport 1",
+        "EUROSPORT 1 UK",
+        "Eurosport UK"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 158,
+      "epgId": "44879",
+      "name": "Eurosport 2 UK",
+      "searchKeywords": [
+        "Eurosport 2",
+        "EUROSPORT 2 UK"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 159,
+      "epgId": "219100",
+      "name": "Premier Sports 1 UK",
+      "searchKeywords": [
+        "Premier Sports 1",
+        "PREMIER SPORTS 1 UK",
+        "Premier Sports UK"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Serie A",
+        "LaLiga"
+      ]
+    },
+    {
+      "id": 160,
+      "epgId": "219104",
+      "name": "Premier Sports 2 UK",
+      "searchKeywords": [
+        "Premier Sports 2",
+        "PREMIER SPORTS 2 UK"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Serie A"
+      ]
+    },
+    {
+      "id": 161,
+      "epgId": "409254",
+      "name": "LaLigaTV UK",
+      "searchKeywords": [
+        "LaLigaTV",
+        "LA LIGA TV UK",
+        "LaLiga TV"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "La Liga"
+      ]
+    },
+    {
+      "id": 162,
+      "epgId": "76707",
+      "name": "FreeSports UK",
+      "searchKeywords": [
+        "FreeSports",
+        "FREE SPORTS UK",
+        "Free Sports"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 163,
+      "epgId": "431172",
+      "name": "BBC Sport UK",
+      "searchKeywords": [
+        "BBC Sport",
+        "BBC SPORT UK",
+        "BBC Sports"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 164,
+      "epgId": "128532",
+      "name": "ITV Sport UK",
+      "searchKeywords": [
+        "ITV Sport",
+        "ITV SPORTS UK",
+        "ITV Sports"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 165,
+      "epgId": "399489",
+      "name": "Golf Channel USA",
+      "searchKeywords": [
+        "Golf Channel",
+        "GOLF CHANNEL USA",
+        "Golf Channel HD"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "Golf"
+      ]
+    },
+    {
+      "id": 166,
+      "epgId": "454083",
+      "name": "NFL Network",
+      "searchKeywords": [
+        "NFL Network",
+        "NFL NETWORK USA",
+        "NFL NET"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "NFL"
+      ]
+    },
+    {
+      "id": 167,
+      "epgId": "406263",
+      "name": "NBA TV",
+      "searchKeywords": [
+        "NBA TV",
+        "NBA TV USA",
+        "NBA Network"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "NBA"
+      ]
+    },
+    {
+      "id": 168,
+      "epgId": "407571",
+      "name": "MLB Network",
+      "searchKeywords": [
+        "MLB Network",
+        "MLB NETWORK USA",
+        "MLB TV"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "MLB"
+      ]
+    },
+    {
+      "id": 169,
+      "epgId": "408617",
+      "name": "Tennis Channel",
+      "searchKeywords": [
+        "Tennis Channel",
+        "TENNIS CHANNEL USA",
+        "Tennis Channel HD"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "Tennis"
+      ]
+    },
+    {
+      "id": 170,
+      "epgId": "457254",
+      "name": "DAZN 3",
+      "searchKeywords": [
+        "DAZN 3",
+        "DAZN3",
+        "DAZN Sport 3"
+      ],
+      "region": "Multi-region",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 171,
+      "epgId": "409596",
+      "name": "DAZN 4",
+      "searchKeywords": [
+        "DAZN 4",
+        "DAZN4",
+        "DAZN Sport 4"
+      ],
+      "region": "Multi-region",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 172,
+      "epgId": "450672",
+      "name": "BT Sport Box Office",
+      "searchKeywords": [
+        "BT Sport Box Office",
+        "BT BOX OFFICE",
+        "TNT Box Office"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "PPV"
+      ]
+    },
+    {
+      "id": 173,
+      "epgId": "357063",
+      "name": "Sky Sports Box Office UK",
+      "searchKeywords": [
+        "Sky Sports Box Office",
+        "SKY BOX OFFICE",
+        "Sky Box Office HD"
+      ],
+      "region": "UK",
+      "tier": 4,
+      "leagues": [
+        "PPV"
+      ]
+    },
+    {
+      "id": 174,
+      "epgId": "418725",
+      "name": "ESPN Deportes USA",
+      "searchKeywords": [
+        "ESPN Deportes",
+        "ESPN DEPORTES USA",
+        "ESPND"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 175,
+      "epgId": null,
+      "name": "Fox Deportes USA",
+      "searchKeywords": [
+        "Fox Deportes",
+        "FOX DEPORTES USA",
+        "Fox Deportes HD"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "Liga MX"
+      ]
+    },
+    {
+      "id": 176,
+      "epgId": "459219",
+      "name": "GOL TV USA",
+      "searchKeywords": [
+        "GOL TV USA",
+        "GOLTV",
+        "Gol TV"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "La Liga"
+      ]
+    },
+    {
+      "id": 177,
+      "epgId": null,
+      "name": "Willow Cricket USA",
+      "searchKeywords": [
+        "Willow Cricket",
+        "WILLOW USA",
+        "Willow HD"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "Cricket"
+      ]
+    },
+    {
+      "id": 178,
+      "epgId": "427681",
+      "name": "ACC Network",
+      "searchKeywords": [
+        "ACC Network",
+        "ACCN",
+        "ACC Network USA"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "College Sports"
+      ]
+    },
+    {
+      "id": 179,
+      "epgId": "6291",
+      "name": "SEC Network",
+      "searchKeywords": [
+        "SEC Network",
+        "SECN",
+        "SEC Network USA"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "College Sports"
+      ]
+    },
+    {
+      "id": 180,
+      "epgId": "427667",
+      "name": "Big Ten Network",
+      "searchKeywords": [
+        "Big Ten Network",
+        "BTN",
+        "Big10 Network"
+      ],
+      "region": "USA",
+      "tier": 4,
+      "leagues": [
+        "College Sports"
+      ]
+    },
+    {
+      "id": 181,
+      "epgId": "399520",
+      "name": "Astro Cricket",
+      "searchKeywords": [
+        "Astro Cricket",
+        "ASTRO CRICKET MALAYSIA",
+        "Astro Cricket HD"
+      ],
+      "region": "Asia",
+      "tier": 4,
+      "leagues": [
+        "Cricket"
+      ]
+    },
+    {
+      "id": 182,
+      "epgId": null,
+      "name": "Sony ESPN India",
+      "searchKeywords": [
+        "Sony ESPN",
+        "SONY ESPN INDIA",
+        "ESPN India"
+      ],
+      "region": "Asia",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 183,
+      "epgId": "464065",
+      "name": "Star Sports Select 1",
+      "searchKeywords": [
+        "Star Sports Select 1",
+        "SS SELECT 1",
+        "Star Select 1"
+      ],
+      "region": "Asia",
+      "tier": 4,
+      "leagues": [
+        "Cricket"
+      ]
+    },
+    {
+      "id": 184,
+      "epgId": "463953",
+      "name": "Star Sports Select 2",
+      "searchKeywords": [
+        "Star Sports Select 2",
+        "SS SELECT 2"
+      ],
+      "region": "Asia",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 185,
+      "epgId": "6085",
+      "name": "Eurosport 1 Europe",
+      "searchKeywords": [
+        "Eurosport 1 Europe",
+        "EUROSPORT 1 EU"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 186,
+      "epgId": "7049",
+      "name": "Eurosport 2 Europe",
+      "searchKeywords": [
+        "Eurosport 2 Europe",
+        "EUROSPORT 2 EU"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 187,
+      "epgId": "450297",
+      "name": "Sport 1 Netherlands",
+      "searchKeywords": [
+        "Sport 1 Netherlands",
+        "SPORT1 NL",
+        "Sport1 NED"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 188,
+      "epgId": "447006",
+      "name": "Fox Sports 1 Netherlands",
+      "searchKeywords": [
+        "Fox Sports 1 Netherlands",
+        "FOX SPORTS 1 NL",
+        "FS1 NL"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Eredivisie"
+      ]
+    },
+    {
+      "id": 189,
+      "epgId": "417108",
+      "name": "ESPN Netherlands",
+      "searchKeywords": [
+        "ESPN Netherlands",
+        "ESPN NL",
+        "ESPN NED"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Eredivisie"
+      ]
+    },
+    {
+      "id": 190,
+      "epgId": "5750",
+      "name": "Sportklub 1 Serbia",
+      "searchKeywords": [
+        "Sportklub 1",
+        "SPORTKLUB 1 SERBIA",
+        "SK1"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 191,
+      "epgId": "417781",
+      "name": "Play Sports 1 Belgium",
+      "searchKeywords": [
+        "Play Sports 1",
+        "PLAY SPORTS 1 BE",
+        "Play Sports Belgium"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Belgian League"
+      ]
+    },
+    {
+      "id": 192,
+      "epgId": "427992",
+      "name": "RTBF Sport Belgium",
+      "searchKeywords": [
+        "RTBF Sport",
+        "RTBF BELGIUM",
+        "RTBF Sports"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    },
+    {
+      "id": 193,
+      "epgId": "76756",
+      "name": "ORF Sport Austria",
+      "searchKeywords": [
+        "ORF Sport",
+        "ORF SPORT AUSTRIA",
+        "ORF Sports"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Austrian League"
+      ]
+    },
+    {
+      "id": 194,
+      "epgId": "76756",
+      "name": "SRF Sport Switzerland",
+      "searchKeywords": [
+        "SRF Sport",
+        "SRF SWITZERLAND",
+        "SRF Sports"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Swiss League"
+      ]
+    },
+    {
+      "id": 195,
+      "epgId": "392313",
+      "name": "RTS Sport Switzerland",
+      "searchKeywords": [
+        "RTS Sport",
+        "RTS SWITZERLAND",
+        "RTS Sports"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Swiss League"
+      ]
+    },
+    {
+      "id": 196,
+      "epgId": "7449",
+      "name": "Diema Sport Bulgaria",
+      "searchKeywords": [
+        "Diema Sport",
+        "DIEMA BULGARIA",
+        "Diema Sports"
+      ],
+      "region": "Europe",
+      "tier": 4,
+      "leagues": [
+        "Bulgarian League"
+      ]
+    },
+    {
+      "id": 197,
+      "epgId": "427992",
+      "name": "CTH Stadium Thailand",
+      "searchKeywords": [
+        "CTH Stadium",
+        "CTH THAILAND",
+        "CTH Sports"
+      ],
+      "region": "Asia",
+      "tier": 4,
+      "leagues": [
+        "Thai League"
+      ]
+    },
+    {
+      "id": 198,
+      "epgId": "410387",
+      "name": "Now Sports Premier League HK",
+      "searchKeywords": [
+        "Now Sports Premier League",
+        "NOW SPORTS HK",
+        "Now PL HK"
+      ],
+      "region": "Asia",
+      "tier": 4,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 199,
+      "epgId": "4085",
+      "name": "SPOTV Korea",
+      "searchKeywords": [
+        "SPOTV",
+        "SPOTV KOREA",
+        "SPOTV KR"
+      ],
+      "region": "Asia",
+      "tier": 4,
+      "leagues": [
+        "Premier League"
+      ]
+    },
+    {
+      "id": 200,
+      "epgId": "365930",
+      "name": "WOWOW Sports Japan",
+      "searchKeywords": [
+        "WOWOW Sports",
+        "WOWOW JAPAN",
+        "WOWOW"
+      ],
+      "region": "Asia",
+      "tier": 4,
+      "leagues": [
+        "Various"
+      ]
+    }
+  ]
+}

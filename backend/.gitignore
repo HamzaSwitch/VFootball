@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables (SENSITIVE - DO NOT COMMIT)
+.env
+.env.local
+.env.production
+
+# Provider data (SENSITIVE - Contains IPTV credentials)
+data/Playlists/*.m3u
+data/Playlists/
+
+# Generated/cached data (can be regenerated)
+data/matches/
+data/cache/
+data/manual-data/*.html
+
+# Keep directory structure but ignore contents
+!data/matches/.gitkeep
+!data/cache/.gitkeep
+!data/index/.gitkeep
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory
+coverage/
+.nyc_output
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Encryption keys (if stored separately)
+*.key
+*.pem
+
+# Debug
+.env.debug
+master-playlists/

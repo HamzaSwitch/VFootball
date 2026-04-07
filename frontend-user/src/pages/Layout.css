@@ -1,0 +1,16 @@
+/* Layout Base */
+.app-layout {
+  min-height: 100vh;
+  background: var(--bg-main);
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1 0 auto;
+}
+
+/* Light theme support */
+[data-theme="light"] .app-layout {
+  background: var(--bg-main);
+}

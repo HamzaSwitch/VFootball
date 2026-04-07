@@ -1,0 +1,169 @@
+{
+  "networkAliases": {
+    "B_SPORT": "beIN Sports",
+    "Ar-B_SPORT": "beIN Sports",
+    "BEIN": "beIN Sports",
+    "bein": "beIN Sports",
+    "beIN": "beIN Sports",
+    "Bein": "beIN Sports",
+    "SKY_SPORT": "Sky Sports",
+    "SKY": "Sky Sports",
+    "Sky": "Sky Sports",
+    "ESPN_": "ESPN",
+    "espn": "ESPN",
+    "SPORT_MAX": "SportsMax",
+    "SPORTSMAX": "SportsMax",
+    "Carib SPORT MAX": "SportsMax",
+    "Carib Sportsmax": "SportsMax",
+    "DAZN_": "DAZN",
+    "dazn": "DAZN",
+    "TNT_SPORT": "TNT Sports",
+    "BT_SPORT": "BT Sport",
+    "PREMIER_SPORT": "Premier Sports",
+    "ELEVEN_SPORT": "Eleven Sports",
+    "SPORTKLUB": "Sportklub",
+    "EUROSPORT": "Eurosport",
+    "ASTRO": "Astro",
+    "CANAL_PLUS": "Canal+",
+    "CANAL+": "Canal+",
+    "ZIGGO": "Ziggo Sport",
+    "VIAPLAY": "Viaplay",
+    "NOVA": "Nova Sports",
+    "COSMOTE": "Cosmote Sport",
+    "OTE": "OTE Sport"
+  },
+
+  "regionAliases": {
+    "MENA": ["Middle East", "Arabic", "AR", "Qatar", "UAE", "Saudi"],
+    "UK": ["United Kingdom", "England", "Britain", "GB"],
+    "USA": ["United States", "America", "US"],
+    "France": ["FR", "French"],
+    "Germany": ["DE", "German", "Deutschland"],
+    "Spain": ["ES", "Spanish", "España"],
+    "Italy": ["IT", "Italian", "Italia"],
+    "Netherlands": ["NL", "Dutch", "Holland"],
+    "Belgium": ["BE", "Belgian"],
+    "Portugal": ["PT", "Portuguese"],
+    "Turkey": ["TR", "Turkish"],
+    "Greece": ["GR", "Greek"],
+    "Caribbean": ["Carib"],
+    "Indonesia": ["ID", "Indonesian"],
+    "Canada": ["CA", "Canadian"],
+    "Australia": ["AU", "Australian", "AUS"],
+    "Serbia": ["RS", "Serbian"],
+    "Croatia": ["HR", "Croatian"]
+  },
+
+  "languageCodes": {
+    "AR": "Arabic",
+    "EN": "English",
+    "FR": "French",
+    "ES": "Spanish",
+    "DE": "German",
+    "IT": "Italian",
+    "PT": "Portuguese",
+    "NL": "Dutch",
+    "TR": "Turkish",
+    "EL": "Greek",
+    "RU": "Russian",
+    "PL": "Polish",
+    "ID": "Indonesian",
+    "TH": "Thai"
+  },
+
+  "regionalCompatibility": {
+    "beIN Sports": {
+      "MENA": {
+        "compatible": ["Middle East", "Arabic", "Qatar", "UAE"],
+        "incompatible": ["France", "USA", "Canada", "Indonesia", "Turkey"]
+      },
+      "France": {
+        "compatible": ["FR"],
+        "incompatible": ["MENA", "USA", "Canada", "Indonesia", "Turkey"]
+      },
+      "USA": {
+        "compatible": ["US", "Canada"],
+        "incompatible": ["MENA", "France", "Indonesia", "Turkey"]
+      },
+      "Indonesia": {
+        "compatible": ["ID"],
+        "incompatible": ["MENA", "France", "USA", "Turkey"]
+      },
+      "Turkey": {
+        "compatible": ["TR"],
+        "incompatible": ["MENA", "France", "USA", "Indonesia"]
+      }
+    },
+    "DAZN": {
+      "Germany": {
+        "compatible": ["DE"],
+        "incompatible": ["Canada", "Italy", "Spain", "Japan"]
+      },
+      "Canada": {
+        "compatible": ["CA"],
+        "incompatible": ["Germany", "Italy", "Spain", "Japan"]
+      },
+      "Italy": {
+        "compatible": ["IT"],
+        "incompatible": ["Germany", "Canada", "Spain", "Japan"]
+      },
+      "Spain": {
+        "compatible": ["ES"],
+        "incompatible": ["Germany", "Canada", "Italy", "Japan"]
+      },
+      "Japan": {
+        "compatible": ["JP"],
+        "incompatible": ["Germany", "Canada", "Italy", "Spain"]
+      }
+    },
+    "Sky Sports": {
+      "UK": {
+        "compatible": ["England", "Britain", "GB", "UK"],
+        "incompatible": ["Germany", "Italy", "Austria"]
+      },
+      "Germany": {
+        "compatible": ["DE", "Deutschland", "Austria"],
+        "incompatible": ["UK", "Italy"]
+      },
+      "Italy": {
+        "compatible": ["IT", "Italia"],
+        "incompatible": ["UK", "Germany"]
+      }
+    }
+  },
+
+  "channelNumberEquivalents": {
+    "1": ["1", "01", "One"],
+    "2": ["2", "02", "Two"],
+    "3": ["3", "03", "Three"],
+    "4": ["4", "04", "Four"],
+    "5": ["5", "05", "Five"],
+    "Premium": ["Premium", "Prem", "P"],
+    "Main Event": ["Main Event", "Main"],
+    "Premier League": ["Premier League", "PL", "EPL"],
+    "Football": ["Football", "Soccer"],
+    "News": ["News", "HQ"]
+  },
+
+  "categoryKeywords": {
+    "Sports": ["sport", "football", "soccer", "basketball", "tennis", "golf", "racing", "cricket", "rugby"],
+    "News": ["news", "24", "breaking"],
+    "Movies": ["movie", "cinema", "film", "blockbuster"],
+    "Entertainment": ["entertainment", "variety", "reality"],
+    "Kids": ["kids", "children", "cartoon", "junior"],
+    "Music": ["music", "mtv", "vh1", "hits"],
+    "Documentary": ["documentary", "doc", "discovery", "national geographic", "history"],
+    "General": ["general", "variety", "mix"]
+  },
+
+  "qualityIndicators": ["4K", "UHD", "FHD", "HD", "SD", "HQ", "LQ"],
+
+  "excludePatterns": [
+    "backup",
+    "test",
+    "offline",
+    "disabled",
+    "old",
+    "temp"
+  ]
+}

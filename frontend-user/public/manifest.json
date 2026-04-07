@@ -1,0 +1,21 @@
+{
+  "short_name": "Football Live",
+  "name": "Football Live - Live Scores & Streaming",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#dc2626",
+  "background_color": "#0f172a",
+  "description": "Get real-time football scores, live match updates, and streaming for all major leagues"
+}
