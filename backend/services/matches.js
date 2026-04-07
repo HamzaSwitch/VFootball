@@ -87,30 +87,29 @@ class SimpleMatches {
     console.log('✅ EPG data prefetched and cached for 24 hours');
   }
 
-  // Start live 12-second updates
+  // Start live match updates
   startLiveUpdates() {
     if (this.isLiveMode) {
       console.log('⚡ Live updates already running');
       return;
     }
 
-    console.log('🚀 Starting 12-second live match updates...');
+    const interval = parseInt(process.env.MATCHES_UPDATE_INTERVAL) || 60000;
+    console.log(`🚀 Starting live match updates (every ${interval / 1000}s)...`);
     this.isLiveMode = true;
 
     // Initial load
     this.getTodaysMatchesLive();
 
-    // Update every 12 seconds
     this.updateInterval = setInterval(async () => {
       try {
         await this.getTodaysMatchesLive();
-        console.log('⚡ 12s update completed');
       } catch (error) {
-        console.error('❌ 12s update failed:', error.message);
+        console.error('❌ Live update failed:', error.message);
       }
-    }, 12000);
+    }, interval);
 
-    console.log('✅ Live updates started (12-second intervals)');
+    console.log(`✅ Live updates started (${interval / 1000}s intervals)`);
   }
 
   // Stop live updates
@@ -128,9 +127,10 @@ class SimpleMatches {
     const targetDate = date || new Date().toISOString().split('T')[0];
     const cacheKey = `matches_${targetDate}`;
 
-    // Check cache first - NOW ONLY 12 SECONDS for live updates
+    // Check cache first - match the update interval
+    const cacheMs = parseInt(process.env.MATCHES_UPDATE_INTERVAL) || 60000;
     const cached = this.cache.get(cacheKey);
-    if (cached && (Date.now() - cached.timestamp < 12 * 1000)) { // 12 second cache
+    if (cached && (Date.now() - cached.timestamp < cacheMs)) {
       return cached.data;
     }
 

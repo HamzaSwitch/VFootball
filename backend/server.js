@@ -9,7 +9,7 @@ const path = require('path');
 const SimpleMatches = require('./services/matches');
 const SimpleProviders = require('./services/providers');
 const SessionManager = require('./services/sessionManager');
-const restreamService = require('./services/restreamer');
+// const restreamService = require('./services/restreamer'); // Disabled for free tier (requires FFmpeg)
 const { authenticateAdmin, logAdminRequest } = require('./middleware/adminAuth');
 
 // Perfect Backend - New Imports
@@ -548,9 +548,9 @@ app.use('/api/hls', hlsProxyRouter);
 const streamTokenRouter = require('./routes/streamToken');
 app.use('/api/stream', streamTokenRouter);
 
-// Import restream routes (NEW - FFmpeg-based restreaming)
-const restreamRouter = require('./routes/restream');
-app.use('/api/restream', restreamRouter);
+// Restream routes disabled for free tier (requires FFmpeg)
+// const restreamRouter = require('./routes/restream');
+// app.use('/api/restream', restreamRouter);
 
 // Import admin control routes
 const adminRouter = require('./routes/admin');
@@ -685,8 +685,8 @@ app.get('/api/channel/:channelName', async (req, res) => {
     res.locals.backupStreams = backupStreams;
     res.locals.healthStats = healthResults.summary;
 
-    // NEW: If restream is requested, use FFmpeg restreaming instead of direct proxy
-    if (useRestream) {
+    // Restream via FFmpeg (disabled on free tier)
+    if (useRestream && false) {
       try {
         console.log(`🎬 Starting FFmpeg restream for ${channelName} via ${primaryStream.provider}`);
 
@@ -1487,46 +1487,16 @@ app.get('/api/stream/:matchId/:channelId', async (req, res) => {
 
     console.log(`🔧 Source URL (provider: ${bestStream.provider}): ${sourceUrl.substring(0, 80)}...`);
 
-    // Start FFmpeg restream (or return existing restream if already active)
-    try {
-      const session = await restreamService.startRestream(channelId, sourceUrl, {
-        channelName: channelName,
+    // Return master playlist URL (direct proxy)
+    return res.json({
+      success: true,
+      stream: {
+        url: `/api/channels/${channelId}/playlist.m3u8`,
         quality: bestStream.quality,
-        provider: bestStream.provider
-      });
-
-      console.log(`✅ Restream session active for ${channelName} (status: ${session.status})`);
-
-      // Return restream playlist URL
-      return res.json({
-        success: true,
-        stream: {
-          url: `/api/restream/${channelId}/playlist.m3u8`,
-          quality: bestStream.quality,
-          provider: bestStream.provider,
-          streamCount: channelData.streams.length,
-          restream: true,
-          status: session.status
-        }
-      });
-
-    } catch (restreamError) {
-      console.error(`❌ Failed to start restream for ${channelName}:`, restreamError.message);
-
-      // Fallback to master playlist if restream fails
-      return res.json({
-        success: true,
-        stream: {
-          url: `/api/channels/${channelId}/playlist.m3u8`,
-          quality: 'Multi-Quality',
-          provider: 'Multi-Provider',
-          streamCount: channelData.streams.length,
-          restream: false,
-          fallback: true,
-          warning: 'Restream unavailable, using direct proxy'
-        }
-      });
-    }
+        provider: bestStream.provider,
+        streamCount: channelData.streams.length
+      }
+    });
 
   } catch (error) {
     console.error('Error getting stream:', error);
@@ -2091,99 +2061,35 @@ app.listen(port, () => {
     try {
       console.log('🔄 Initializing data...');
 
-      // Strategy 4: Optional EPG indexing on startup (memory optimization)
-      const EPGChannelIndexer = require('./utils/epgChannelIndexer');
-      const epgIndexer = new EPGChannelIndexer();
-
-      // Check environment variable to skip indexing on startup
-      const skipIndexing = process.env.SKIP_EPG_INDEX_ON_STARTUP === 'true';
-      const maxAgeDays = parseInt(process.env.EPG_INDEX_MAX_AGE_DAYS) || 7;
-
-      if (skipIndexing) {
-        console.log('⏭️  Skipping EPG indexing on startup (SKIP_EPG_INDEX_ON_STARTUP=true)');
-
-        // Check if index exists and is fresh
-        const stats = epgIndexer.getStats();
-        if (stats.lastIndexed) {
-          const ageHours = (Date.now() - stats.lastIndexed) / (1000 * 60 * 60);
-          const ageDays = ageHours / 24;
-          console.log(`📊 Using existing index (age: ${ageDays.toFixed(1)} days, ${stats.channelsWithStreams}/${stats.totalChannels} channels)`);
-
-          if (ageDays > maxAgeDays) {
-            console.log(`⚠️  Index is stale (>${maxAgeDays} days), trigger re-indexing via /api/admin/index-epg`);
-          }
-        } else {
-          console.log('⚠️  No index found, trigger indexing manually via /api/admin/index-epg');
-        }
-      } else {
-        // Original behavior: index if needed
-        console.log('🔄 Checking if EPG index needs refresh...');
-
-        if (epgIndexer.needsRefresh()) {
-          console.log('🔄 EPG index needs refresh, running indexer...');
-          await epgIndexer.indexAllChannels();
-        } else {
-          const stats = epgIndexer.getStats();
-          console.log(`✅ EPG index is fresh: ${stats.channelsWithStreams}/${stats.totalChannels} channels indexed`);
-        }
-      }
-
-      // Schedule weekly refresh (7 days)
-      setInterval(async () => {
-        console.log('🔄 Weekly EPG index refresh starting...');
-        try {
-          await epgIndexer.indexAllChannels();
-          console.log('✅ Weekly EPG index refresh complete');
-        } catch (error) {
-          console.error('❌ Weekly EPG index refresh failed:', error.message);
-        }
-      }, 7 * 24 * 60 * 60 * 1000); // 7 days in milliseconds
-
-      console.log('⏰ EPG index refresh scheduled: every 7 days');
-
       // Provider stats
       const providersStats = providers.getStats();
       console.log(`✅ ${providersStats.providers} providers configured`);
 
-      // CLEAN UP OLD MASTER PLAYLISTS (daily at midnight)
+      // Clean up old master playlists
       cleanupOldMasterPlaylists();
-      setInterval(cleanupOldMasterPlaylists, 24 * 60 * 60 * 1000); // Run daily
-      console.log('🧹 Master playlists cleanup scheduled (daily at midnight)');
+      setInterval(cleanupOldMasterPlaylists, 24 * 60 * 60 * 1000);
 
-      // LOAD CACHED MATCHES FROM DISK (if available)
+      // Load cached matches from disk
       await matches.loadCachedMatchesOnStartup();
 
-      // PREFETCH EPG DATA (warm the cache for 24 hours)
-      await matches.prefetchEPGData();
-
-      // START 12-SECOND LIVE UPDATES
+      // Start live match updates (interval from MATCHES_UPDATE_INTERVAL env, default 60s)
       matches.startLiveUpdates();
 
-      // Note: Auto-scheduler functionality is available via IndexerScheduler
-      // See services/scheduler.js for channel indexing scheduler
-      console.log('✅ Match live updates initialized');
-
-      // Log restream service status
-      console.log('🎬 FFmpeg Restreamer Service initialized');
-      console.log(`📊 Max concurrent restreams: ${require('./config/ffmpegConfig').maxConcurrentStreams}`);
-
-      console.log('🚀 Server ready with Live Updates + Auto-Scraper + Channel Cache + Restreaming!');
+      console.log('🚀 Server ready!');
     } catch (error) {
       console.error('❌ Initialization error:', error.message);
     }
   }, 1000);
 });
 
-// Graceful shutdown handler for restream service
+// Graceful shutdown
 process.on('SIGTERM', () => {
-  console.log('🛑 SIGTERM received, stopping all restreams...');
-  restreamService.stopAll();
+  console.log('🛑 SIGTERM received, shutting down...');
   process.exit(0);
 });
 
 process.on('SIGINT', () => {
-  console.log('🛑 SIGINT received, stopping all restreams...');
-  restreamService.stopAll();
+  console.log('🛑 SIGINT received, shutting down...');
   process.exit(0);
 });
 
