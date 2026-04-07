@@ -1,0 +1,42 @@
+services:
+  # Backend API
+  - type: web
+    name: vfootball-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    plan: free
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_SECRET
+        sync: false
+      - key: API_FOOTBALL_KEY
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: SKIP_EPG_INDEX_ON_STARTUP
+        value: "true"
+
+  # Frontend (User)
+  - type: web
+    name: vfootball
+    runtime: static
+    rootDir: frontend-user
+    buildCommand: npm install && npm run build
+    staticPublishPath: build
+    plan: free
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: REACT_APP_API_URL
+        sync: false

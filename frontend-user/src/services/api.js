@@ -200,7 +200,7 @@ class ApiService {
   // HLS Proxy methods for CORS-enabled streaming
   async getProxiedStreamUrl(streamUrl) {
     const encodedUrl = encodeURIComponent(streamUrl);
-    return `http://localhost:5001/api/hls/proxy/${encodedUrl}`;
+    return `${API_BASE_URL}/hls/proxy/${encodedUrl}`;
   }
 
   async getChannelStreamProxied(channelName) {
