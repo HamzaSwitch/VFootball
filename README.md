@@ -1,55 +1,64 @@
-# VFootball IPTV Platform
+# VFootball
 
-**Simple, reliable platform to show today's football matches with channels.**
+Live football streaming platform with real-time match tracking, multi-provider IPTV support, and admin dashboard.
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
-# Install dependencies
+# Install all dependencies
 npm install
 
-# Configure environment
-cp .env.example .env
-# Edit .env with your API keys and IPTV credentials
+# Configure backend
+cp backend/.env.example backend/.env
+# Edit backend/.env with your API keys and provider credentials
 
-# Start server
-npm start
-
-# Visit http://localhost:5001
+# Start everything (backend + both frontends)
+npm run dev
 ```
 
-## 📁 Project Structure
+- **Backend API:** http://localhost:5001
+- **User Frontend:** http://localhost:3000
+- **Admin Dashboard:** http://localhost:3001
+
+## Project Structure
 
 ```
 VFootball/
-├── routes/          # API endpoints
-├── services/        # Business logic  
-├── config/          # Configuration
-├── middleware/      # Express middleware
-├── frontend/        # React application
-├── docs/            # Documentation
-├── tests/           # Test files
-└── server.js        # Main entry point
+├── backend/            # Express API server
+│   ├── routes/         # API endpoints
+│   ├── services/       # Business logic (matches, providers, auth)
+│   ├── middleware/     # Auth, CORS, rate limiting
+│   ├── utils/          # Helpers (logger, encryption, channel matching)
+│   ├── config/         # Environment and app config
+│   ├── data/           # Provider configs, EPG data
+│   └── server.js       # Entry point
+├── frontend-user/      # React app for end users
+│   ├── src/pages/      # Home, match detail, stream player, channels
+│   ├── src/services/   # API client
+│   └── src/components/ # Shared components
+├── frontend-admin/     # React admin dashboard
+│   ├── src/components/ # Dashboard, login, provider manager
+│   └── src/contexts/   # Auth context
+├── shared-branding/    # Shared CSS design system
+└── docs/               # API, architecture, and deployment docs
 ```
 
-## 📖 Documentation
+## Features
 
-- [Full Documentation](./docs/README.md)
-- [API Reference](./docs/API.md)
-- [Setup Guide](./docs/SETUP.md)
+- Real-time football match listings with live scores
+- Multi-provider IPTV stream discovery
+- HLS proxy for CORS-free streaming
+- FFmpeg-based restreaming
+- JWT admin authentication
+- EPG channel indexing
+- Rate limiting and API key support
 
-## 🎯 Core Features
+## Tech Stack
 
-- Shows today's football matches
-- Lists available streaming channels
-- Real-time score updates
-- Multiple IPTV provider support
-- Clean, simple interface
+- **Backend:** Node.js, Express, JWT, FFmpeg
+- **Frontend:** React 18, React Router, Axios, HLS.js
+- **APIs:** API-Football, IPTV providers
 
-## 📜 License
+## License
 
 MIT
-
----
-
-**VFootball v2.0** - Show today's matches with channels

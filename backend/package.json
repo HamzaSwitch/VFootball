@@ -1,6 +1,6 @@
 {
-  "name": "vfootball",
-  "version": "2.0.0",
+  "name": "vfootball-backend",
+  "version": "1.0.0",
   "description": "Auto-Updating Football Streaming Platform",
   "main": "server.js",
   "scripts": {
@@ -12,12 +12,7 @@
     "test:integration": "jest tests/integration",
     "test:coverage": "jest --coverage",
     "test:watch": "jest --watch",
-    "lint": "eslint . --ext .js",
-    "typecheck": "tsc --noEmit",
-    "clean": "del /s /q node_modules coverage data\\cache data\\Playlists\\*.m3u",
-    "script:test-stream": "node scripts/test-stream-validation.js",
-    "script:test-indexer": "node scripts/test-indexer.js",
-    "script:test-channels": "node scripts/test-today-channels.js"
+    "lint": "eslint . --ext .js"
   },
   "keywords": [
     "football",
@@ -54,13 +49,8 @@
     "xml2js": "^0.6.2"
   },
   "devDependencies": {
-    "@types/cors": "^2.8.19",
-    "@types/express": "^5.0.3",
-    "@types/jest": "^30.0.0",
-    "@types/node": "^24.5.2",
     "jest": "^30.1.3",
     "nodemon": "^3.0.1",
-    "supertest": "^7.1.4",
-    "typescript": "^5.9.2"
+    "supertest": "^7.1.4"
   }
 }

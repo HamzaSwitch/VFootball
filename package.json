@@ -15,8 +15,7 @@
     "start:backend": "npm run start --workspace=backend",
     "start:user": "npm run start --workspace=frontend-user",
     "start:admin": "npm run start --workspace=frontend-admin",
-    "test": "npm run test --workspace=frontend-user && npm run test --workspace=frontend-admin",
-    "install:all": "npm install --workspaces",
+    "test": "npm run test --workspace=backend",
     "clean": "rm -rf node_modules backend/node_modules frontend-user/node_modules frontend-admin/node_modules"
   },
   "devDependencies": {
@@ -28,7 +27,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "."
+    "url": "https://github.com/HamzaSwitch/VFootball.git"
   },
   "keywords": [
     "football",
@@ -38,6 +37,6 @@
     "express",
     "node"
   ],
-  "author": "VFootball Team",
+  "author": "XHamzaX",
   "license": "MIT"
 }

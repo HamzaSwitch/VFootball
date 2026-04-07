@@ -1,90 +1,68 @@
 # VFootball - Live Football Streaming Application
 
-## Dependencies
+# Dependencies
 node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-## Production builds
+# Production builds
 build/
 dist/
 
-## Environment variables
+# Environment variables
 .env
-.env.local
-.env.production
+.env.*
+!.env.example
 
-## Logs
+# Logs
 logs/
 *.log
 
-## Database
+# Database
 *.db
 *.sqlite
 
-## OS generated files
+# OS generated files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
+ehthumbs.db
 
-## IDE files
+# IDE / editor files
 .vscode/
 .idea/
+.claude/
 *.swp
 *.swo
 
-## Temporary files
+# Temporary files
 tmp/
 temp/
 *.tmp
 
-## Archive files
+# Archive files
 *.tar.gz
 *.zip
 *.rar
 
-## PM2
-ecosystem.config.js
-
-## Docker
-Dockerfile
-docker-compose.yml
-
-## Nginx
-nginx.conf
-*.nginx.conf
-
-## Deployment scripts
-deploy.sh
-setup-domain.sh
-quickstart.sh
-test-setup.sh
-deploy.bat
-
-## Test files
-test-*.html
-coverage/
-*.lcov
-
-## Cache and data files
+# Cache and data files
 cache/
 data/cache/
 data/Playlists/*.m3u
 data/index/*.json
 *.cache
 
-## Backup files
+# Backup files
 *.backup
 *.bak
 backups/
-server.js.backup
 
-## Custom
-nul
-frontend/nul
+# Trash
 Trash/
+
+# Windows artifacts
+nul
+
+# Coverage
+coverage/
+*.lcov
